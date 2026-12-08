@@ -36,24 +36,18 @@ export function ComoFunciona() {
   return (
     <section
       id="como-funciona"
-      className="relative py-24 md:py-32 px-6 md:px-12 w-full bg-[#0F1626] border-t border-[#1E293B] overflow-hidden"
+      className="relative py-24 md:py-32 px-6 md:px-12 w-full bg-[#F7F6F2] border-t border-[#D9D7D0] overflow-hidden"
     >
-      {/* Transição para a chamada final: degradê de 160px para #0A0F1C sólido (faixa navy) */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-[#0A0F1C] pointer-events-none"
-      />
-
       <div className="relative z-10 max-w-7xl mx-auto w-full">
         <FadeIn>
           <div className="mb-16 text-center">
-            <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
+            <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] font-bold mb-4 block">
               Como Funciona
             </span>
-            <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight mb-6 text-white">
+            <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight mb-6 text-[#0F1420]">
               Do diagnóstico à visibilidade
             </h2>
-            <p className="font-body text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+            <p className="font-body text-lg text-[#5B6472] max-w-2xl mx-auto leading-relaxed">
               Um caminho claro e sem ambiguidades. Cada etapa com escopo definido e resultado
               mensurável.
             </p>
@@ -64,38 +58,31 @@ export function ComoFunciona() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
           {steps.map((step, index) => (
             <FadeIn key={step.number} delay={index * 150}>
-              <div
-                className="premium-card flex flex-col h-full p-8 rounded-lg relative group hover:!border-accent2/50 transition-colors"
-                style={{
-                  background: 'rgba(17, 24, 39, 0.85)',
-                  backdropFilter: 'blur(12px)',
-                  WebkitBackdropFilter: 'blur(12px)',
-                }}
-              >
+              <div className="flex flex-col h-full p-8 rounded-lg relative group bg-white border border-[#D9D7D0] hover:border-[#426ED7] transition-colors">
                 <div className="flex items-center justify-between mb-6">
-                  <span className="font-display text-5xl lg:text-6xl font-bold text-[#94A3B8]/20 group-hover:text-accent/40 transition-colors duration-500">
+                  <span className="font-display text-5xl lg:text-6xl font-bold text-[#5B6472]/20 group-hover:text-[#426ED7]/40 transition-colors duration-500">
                     {step.number}
                   </span>
-                  <span className="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 bg-[#0A0F1C]/80 border border-[#1E293B] rounded-sm text-muted-foreground group-hover:text-accent2 transition-colors">
+                  <span className="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 bg-white border border-[#D9D7D0] rounded-sm text-[#5B6472] group-hover:text-[#426ED7] transition-colors">
                     {step.subtitle}
                   </span>
                 </div>
 
-                <h3 className="font-display text-2xl font-semibold text-white mb-3">
+                <h3 className="font-display text-2xl font-semibold text-[#0F1420] mb-3">
                   {step.title}
                 </h3>
 
-                <p className="font-body text-sm text-muted-foreground leading-relaxed flex-1 mb-6">
+                <p className="font-body text-sm text-[#5B6472] leading-relaxed flex-1 mb-6">
                   {step.description}
                 </p>
 
                 {step.link && step.linkLabel && (
                   <Link
                     to={step.link}
-                    className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-muted-foreground hover:text-accent2 transition-colors group/link mt-auto pt-4 border-t border-[#1E293B]"
+                    className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#5B6472] hover:text-[#426ED7] transition-colors group/link mt-auto pt-4 border-t border-[#D9D7D0]"
                   >
                     {step.linkLabel}
-                    <ArrowRight className="w-3.5 h-3.5 text-accent group-hover/link:translate-x-1 transition-transform" />
+                    <ArrowRight className="w-3.5 h-3.5 text-[#426ED7] group-hover/link:translate-x-1 transition-transform" />
                   </Link>
                 )}
               </div>

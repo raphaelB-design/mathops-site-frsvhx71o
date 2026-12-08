@@ -15,23 +15,23 @@ export function ValueStatement() {
   return (
     <section
       id="about"
-      className="relative py-24 md:py-32 px-6 md:px-12 w-full bg-[#0F1626] border-y border-[#1E293B] overflow-hidden"
+      className="relative py-24 md:py-32 px-6 md:px-12 w-full bg-[#F7F6F2] border-y border-[#D9D7D0] overflow-hidden"
     >
       <div className="relative z-10 max-w-7xl mx-auto w-full">
         {/* Desktop: texto à esquerda, painel executivo à direita. Celular: painel abaixo do texto */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
           <div className="flex flex-col gap-8">
             <FadeIn>
-              <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight">
+              <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight text-[#0F1420]">
                 Empresas não quebram por falta de esforço. Quebram por decisões que pareciam certas
                 e nunca foram testadas com dados.
               </h2>
             </FadeIn>
 
             <FadeIn delay={200}>
-              <p className="font-body text-lg md:text-xl text-muted-foreground leading-relaxed">
-                <strong className="text-white font-medium">MathOps Strategy</strong>&nbsp;nasce do
-                encontro entre rigor matemático e operação real. Onde antes havia opinião,
+              <p className="font-body text-lg md:text-xl text-[#5B6472] leading-relaxed">
+                <strong className="text-[#0F1420] font-medium">MathOps Strategy</strong>&nbsp;nasce
+                do encontro entre rigor matemático e operação real. Onde antes havia opinião,
                 instalamos evidência: auditável, replicável e pronta para acompanhar o crescimento
                 da sua empresa.
               </p>
@@ -41,7 +41,7 @@ export function ValueStatement() {
                 {pills.map((pill, idx) => (
                   <div
                     key={idx}
-                    className="px-4 py-2 border border-[#1E293B] bg-[#111827]/70 backdrop-blur-sm rounded-md font-mono text-xs uppercase tracking-wider text-[#94A3B8] hover:border-accent/60 hover:text-white transition-all cursor-default"
+                    className="px-4 py-2 border border-[#D9D7D0] bg-white rounded-md font-mono text-xs uppercase tracking-wider text-[#5B6472] hover:border-[#426ED7] hover:text-[#0F1420] transition-all cursor-default"
                   >
                     {pill}
                   </div>

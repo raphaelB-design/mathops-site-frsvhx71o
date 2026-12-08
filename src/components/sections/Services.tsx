@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react'
 import { useLocation } from 'react-router-dom'
 import { Layers, Eye, Cpu, ShieldCheck, CheckCircle2, ChevronRight } from 'lucide-react'
 import { serviceLayers } from '@/config/servicesData'
-import { SectionBackdrop, SectionBackdropVariant } from '@/components/SectionBackdrop'
+import type { SectionBackdropVariant } from '@/components/SectionBackdrop'
 
 import { useReducedMotion } from '@/hooks/use-reduced-motion'
 import { cn } from '@/lib/utils'
@@ -29,14 +29,14 @@ const layerMetadata = [
     icon: Eye,
     colorClasses: {
       badge:
-        'border-accent/40 bg-accent/15 text-blue-200 group-hover:border-accent/70 group-hover:bg-accent/20 group-hover:text-blue-100',
-      dot: 'bg-accent',
-      legendBorder: 'border-accent/30 bg-accent/5 text-blue-200',
-      bullet: 'text-accent',
-      bar: 'from-accent via-accent/80 to-accent2',
-      indicator: 'bg-accent',
-      indicatorGlow: 'shadow-[0_0_12px_rgba(61,99,221,0.5)]',
-      textActive: 'text-blue-200',
+        'border-[#D9D7D0] bg-white text-[#426ED7] group-hover:border-[#426ED7]/70 group-hover:text-[#0F1420]',
+      dot: 'bg-[#426ED7]',
+      legendBorder: 'border-[#D9D7D0] bg-white text-[#0F1420]',
+      bullet: 'text-[#426ED7]',
+      bar: 'from-[#426ED7] via-[#426ED7]/80 to-[#0F1420]',
+      indicator: 'bg-[#426ED7]',
+      indicatorGlow: 'shadow-[0_0_12px_rgba(66,110,215,0.35)]',
+      textActive: 'text-[#0F1420]',
     },
   },
   {
@@ -49,14 +49,14 @@ const layerMetadata = [
     icon: Cpu,
     colorClasses: {
       badge:
-        'border-accent2/40 bg-accent2/15 text-teal-200 group-hover:border-accent2/70 group-hover:bg-accent2/20 group-hover:text-teal-100',
-      dot: 'bg-accent2',
-      legendBorder: 'border-accent2/30 bg-accent2/5 text-teal-200',
-      bullet: 'text-accent2',
-      bar: 'from-accent2 via-accent2/80 to-sky-300',
-      indicator: 'bg-accent2',
-      indicatorGlow: 'shadow-[0_0_12px_rgba(46,184,166,0.5)]',
-      textActive: 'text-teal-200',
+        'border-[#D9D7D0] bg-white text-[#5B6472] group-hover:border-[#426ED7]/70 group-hover:text-[#0F1420]',
+      dot: 'bg-[#5B6472]',
+      legendBorder: 'border-[#D9D7D0] bg-white text-[#0F1420]',
+      bullet: 'text-[#426ED7]',
+      bar: 'from-[#426ED7] via-[#426ED7]/80 to-[#0F1420]',
+      indicator: 'bg-[#426ED7]',
+      indicatorGlow: 'shadow-[0_0_12px_rgba(66,110,215,0.35)]',
+      textActive: 'text-[#0F1420]',
     },
   },
   {
@@ -68,14 +68,14 @@ const layerMetadata = [
     icon: ShieldCheck,
     colorClasses: {
       badge:
-        'border-indigo-400/40 bg-indigo-500/15 text-indigo-200 group-hover:border-indigo-300/70 group-hover:bg-indigo-500/20 group-hover:text-indigo-100',
-      dot: 'bg-indigo-300',
-      legendBorder: 'border-indigo-500/30 bg-indigo-500/5 text-indigo-300',
-      bullet: 'text-indigo-300',
-      bar: 'from-indigo-500 via-indigo-400 to-accent2',
-      indicator: 'bg-indigo-400',
-      indicatorGlow: 'shadow-[0_0_12px_rgba(129,140,248,0.5)]',
-      textActive: 'text-indigo-200',
+        'border-[#D9D7D0] bg-white text-[#5B6472] group-hover:border-[#426ED7]/70 group-hover:text-[#0F1420]',
+      dot: 'bg-[#5B6472]',
+      legendBorder: 'border-[#D9D7D0] bg-white text-[#0F1420]',
+      bullet: 'text-[#426ED7]',
+      bar: 'from-[#426ED7] via-[#426ED7]/80 to-[#0F1420]',
+      indicator: 'bg-[#426ED7]',
+      indicatorGlow: 'shadow-[0_0_12px_rgba(66,110,215,0.35)]',
+      textActive: 'text-[#0F1420]',
     },
   },
 ] as const
@@ -273,28 +273,18 @@ export function Services() {
   return (
     <section
       id="servicos"
-      className="relative py-24 md:py-32 px-6 md:px-12 w-full bg-[#0A0F1C] border-t border-[#1E293B] overflow-hidden"
+      className="relative py-24 md:py-32 px-6 md:px-12 w-full bg-[#F7F6F2] border-t border-[#D9D7D0] overflow-hidden"
     >
-      {/* Brilhos radiais atmosféricos */}
-      <div
-        aria-hidden="true"
-        className="absolute top-1/3 left-1/4 -translate-y-1/2 w-[650px] h-[650px] bg-accent/12 blur-[170px] rounded-full pointer-events-none"
-      />
-      <div
-        aria-hidden="true"
-        className="absolute bottom-16 right-1/4 w-[550px] h-[550px] bg-accent2/10 blur-[160px] rounded-full pointer-events-none"
-      />
-
       <div className="relative z-10 max-w-7xl mx-auto w-full">
         {/* Cabeçalho da Seção */}
         <div className="max-w-3xl mb-12 md:mb-16">
-          <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
+          <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] font-bold mb-4 block">
             Nossas Soluções
           </span>
-          <h2 className="font-editorial font-normal text-[32px] md:text-[48px] text-white tracking-tight mb-5 leading-[1.1]">
+          <h2 className="font-editorial font-normal text-[32px] md:text-[48px] text-[#0F1420] tracking-tight mb-5 leading-[1.1]">
             Matriz de Serviços Estratégicos
           </h2>
-          <p className="font-body text-base md:text-lg text-[#94A3B8] leading-relaxed">
+          <p className="font-body text-base md:text-lg text-[#5B6472] leading-relaxed">
             Nove serviços em três camadas: enxergar a operação, modelar decisões e governar riscos.
           </p>
         </div>
@@ -302,11 +292,11 @@ export function Services() {
         {/* Faixa/Linha de Legenda das Camadas antes da narrativa */}
         <div
           aria-label="Legenda das camadas da Matriz de Serviços"
-          className="mb-12 md:mb-16 p-3 sm:p-4 rounded-xl border border-[#1E293B] bg-[#111827]/60 backdrop-blur-md"
+          className="mb-12 md:mb-16 p-3 sm:p-4 rounded-xl border border-[#D9D7D0] bg-white"
         >
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs">
-            <span className="font-mono text-[11px] uppercase tracking-wider text-[#94A3B8] font-semibold flex items-center gap-2">
-              <Layers className="w-3.5 h-3.5 text-accent" aria-hidden="true" />
+            <span className="font-mono text-[11px] uppercase tracking-wider text-[#5B6472] font-semibold flex items-center gap-2">
+              <Layers className="w-3.5 h-3.5 text-[#426ED7]" aria-hidden="true" />
               Estrutura em 3 Camadas:
             </span>
             <div className="flex flex-wrap items-center gap-2 sm:gap-3">
@@ -320,11 +310,12 @@ export function Services() {
                     className={cn(
                       'inline-flex items-center gap-2 px-3 py-1.5 rounded-md border text-xs font-mono transition-all cursor-pointer',
                       layer.colorClasses.legendBorder,
-                      activeLayerNumber === layer.number && 'ring-1 ring-white/30',
+                      activeLayerNumber === layer.number &&
+                        'border-[#426ED7] ring-1 ring-[#426ED7]/40',
                     )}
                   >
                     <Icon className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span className="font-semibold text-white/90">{layer.title}</span>
+                    <span className="font-semibold text-[#0F1420]">{layer.title}</span>
                   </button>
                 )
               })}
@@ -339,14 +330,14 @@ export function Services() {
         <div className="services-story-container lg:grid lg:grid-cols-12 lg:gap-12 relative items-start">
           {/* COLUNA ESQUERDA (DESKTOP STICKY top-24) */}
           <aside className="hidden lg:block lg:col-span-4 sticky top-24 z-20 self-start">
-            <div className="p-6 rounded-2xl border border-[#1E293B] bg-[#0E1626]/85 backdrop-blur-xl shadow-2xl relative overflow-hidden">
+            <div className="p-6 rounded-2xl border border-[#D9D7D0] bg-white relative overflow-hidden">
               <div
                 aria-hidden="true"
-                className="absolute -top-12 -right-12 w-32 h-32 bg-accent/15 blur-2xl rounded-full pointer-events-none"
+                className="absolute -top-12 -right-12 w-32 h-32 bg-[#426ED7]/5 blur-2xl rounded-full pointer-events-none"
               />
 
               <div className="flex items-center gap-2 mb-6">
-                <span className="font-mono text-[11px] uppercase tracking-widest text-accent font-bold">
+                <span className="font-mono text-[11px] uppercase tracking-widest text-[#5B6472] font-bold">
                   Navegação de Camadas
                 </span>
               </div>
@@ -356,11 +347,11 @@ export function Services() {
                 {/* Linha vertical de progresso */}
                 <div
                   aria-hidden="true"
-                  className="absolute left-2 top-2 bottom-2 w-0.5 bg-[#1E293B] rounded-full overflow-hidden"
+                  className="absolute left-2 top-2 bottom-2 w-0.5 bg-[#D9D7D0] rounded-full overflow-hidden"
                 >
                   <div
                     className={cn(
-                      'scroll-story-timeline-fill w-full bg-gradient-to-b from-accent via-accent2 to-indigo-400 transition-all duration-400 ease-smooth',
+                      'scroll-story-timeline-fill w-full bg-[#426ED7] transition-all duration-400 ease-smooth',
                       prefersReducedMotion ? 'transition-none' : '',
                     )}
                     style={{
@@ -380,7 +371,7 @@ export function Services() {
                       type="button"
                       onClick={() => handleNavClick(layer.number)}
                       className={cn(
-                        'group/nav relative text-left w-full transition-all duration-400 ease-smooth flex flex-col gap-1.5 focus:outline-none focus-visible:ring-1 focus-visible:ring-accent rounded-lg p-2 -ml-2',
+                        'group/nav relative text-left w-full transition-all duration-400 ease-smooth flex flex-col gap-1.5 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#426ED7] rounded-lg p-2 -ml-2',
                         isActive ? 'opacity-100' : 'opacity-40 hover:opacity-75',
                         prefersReducedMotion && '!opacity-100 !transition-none',
                       )}
@@ -389,10 +380,10 @@ export function Services() {
                       <span
                         aria-hidden="true"
                         className={cn(
-                          'absolute -left-6 top-3 w-4 h-4 rounded-full border-2 border-[#0A0F1C] flex items-center justify-center transition-all duration-400 ease-smooth',
+                          'absolute -left-6 top-3 w-4 h-4 rounded-full border-2 border-white flex items-center justify-center transition-all duration-400 ease-smooth',
                           isActive
                             ? `${layer.colorClasses.indicator} ${layer.colorClasses.indicatorGlow} scale-110`
-                            : 'bg-[#1E293B]',
+                            : 'bg-[#D9D7D0]',
                           prefersReducedMotion && '!transition-none',
                         )}
                       >
@@ -400,30 +391,32 @@ export function Services() {
                       </span>
 
                       <div className="flex items-center gap-2">
-                        <span className="font-mono text-xs font-bold text-[#94A3B8] tracking-wider uppercase">
+                        <span className="font-mono text-xs font-bold text-[#5B6472] tracking-wider uppercase">
                           0{layer.number}
                         </span>
                         <Icon
                           className={cn(
                             'w-4 h-4 transition-colors',
-                            isActive ? layer.colorClasses.bullet : 'text-zinc-500',
+                            isActive ? layer.colorClasses.bullet : 'text-[#5B6472]',
                           )}
                         />
                         <span
                           className={cn(
                             'font-display text-base font-bold transition-colors leading-snug',
-                            isActive ? 'text-white' : 'text-zinc-400 group-hover/nav:text-zinc-200',
+                            isActive
+                              ? 'text-[#0F1420]'
+                              : 'text-[#5B6472] group-hover/nav:text-[#0F1420]',
                           )}
                         >
                           {layer.shortName}
                         </span>
                       </div>
 
-                      <p className="text-xs text-[#94A3B8] leading-relaxed line-clamp-2 pl-6">
+                      <p className="text-xs text-[#5B6472] leading-relaxed line-clamp-2 pl-6">
                         {layer.description}
                       </p>
 
-                      <div className="pl-6 pt-1 flex items-center gap-1 text-[11px] font-mono text-accent/80 font-medium">
+                      <div className="pl-6 pt-1 flex items-center gap-1 text-[11px] font-mono text-[#426ED7] hover:text-[#0F1420] font-medium">
                         <span>Ver serviços</span>
                         <ChevronRight className="w-3 h-3 group-hover/nav:translate-x-0.5 transition-transform" />
                       </div>
@@ -433,7 +426,7 @@ export function Services() {
               </div>
 
               {/* Rodapé do card sticky */}
-              <div className="mt-8 pt-5 border-t border-[#1E293B]/80 flex items-center justify-between text-xs text-[#94A3B8] font-mono"></div>
+              <div className="mt-8 pt-5 border-t border-[#D9D7D0] flex items-center justify-between text-xs text-[#5B6472] font-mono"></div>
             </div>
           </aside>
 
@@ -459,8 +452,8 @@ export function Services() {
                     'lg:min-h-[88vh] lg:flex lg:flex-col lg:justify-between',
                     // Transição de opacidade e destaque da camada
                     isActive
-                      ? 'opacity-100 border-[#1E293B] bg-[#111827]/40 shadow-xl'
-                      : 'lg:opacity-35 opacity-100 border-[#1E293B]/60 bg-[#111827]/20 hover:opacity-75',
+                      ? 'opacity-100 border-[#D9D7D0] bg-white shadow-xl'
+                      : 'lg:opacity-35 opacity-100 border-[#D9D7D0] bg-white hover:opacity-75',
                     // prefers-reduced-motion desliga transição e força opacidade total
                     prefersReducedMotion && '!opacity-100 !transition-none',
                   )}
@@ -477,16 +470,16 @@ export function Services() {
                         <span className={cn('w-2 h-2 rounded-full shrink-0', colors.dot)} />
                         <span>0{layerNum}</span>
                       </span>
-                      <div className="flex items-center gap-2 text-white/90 font-mono text-xs font-semibold">
-                        <Icon className="w-4 h-4 text-accent" />
+                      <div className="flex items-center gap-2 text-[#0F1420] font-mono text-xs font-semibold">
+                        <Icon className="w-4 h-4 text-[#426ED7]" />
                         <span>{layerGroup.meta.title}</span>
                       </div>
                     </div>
 
-                    <h3 className="font-display text-2xl sm:text-3xl font-semibold text-white tracking-tight mb-2">
+                    <h3 className="font-display text-2xl sm:text-3xl font-semibold text-[#0F1420] tracking-tight mb-2">
                       {layerGroup.meta.shortName}
                     </h3>
-                    <p className="font-body text-sm sm:text-base text-[#94A3B8] max-w-2xl leading-relaxed">
+                    <p className="font-body text-sm sm:text-base text-[#5B6472] max-w-2xl leading-relaxed">
                       {layerGroup.meta.description}
                     </p>
                   </div>
@@ -516,7 +509,7 @@ export function Services() {
                           onMouseEnter={() => setHoveredCardId(service.id)}
                           onMouseLeave={() => setHoveredCardId(null)}
                           className={cn(
-                            'premium-card group relative flex flex-col h-full p-5 sm:p-6 rounded-xl overflow-hidden min-h-[360px] bg-[#111827]/85 hover:bg-[#111827]/95 transition-all duration-300 scroll-mt-28',
+                            'group relative flex flex-col h-full p-5 sm:p-6 rounded-xl overflow-hidden min-h-[360px] bg-white border border-[#D9D7D0] transition-all duration-300 scroll-mt-28',
                             isHighlighted && 'card-highlight-active',
                           )}
                         >
@@ -539,24 +532,10 @@ export function Services() {
                             />
                           )}
 
-                          {/* Backdrop individual do card no hover */}
-                          {service.backdropVariant && isHovered && (
-                            <div
-                              aria-hidden="true"
-                              className="absolute inset-0 pointer-events-none z-0 transition-opacity duration-300"
-                            >
-                              <SectionBackdrop
-                                variant={service.backdropVariant}
-                                isHovered={true}
-                                opacityClass="opacity-[0.25]"
-                              />
-                            </div>
-                          )}
-
                           {/* Barra de acento sutil no topo do card */}
                           <div
                             aria-hidden="true"
-                            className="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-accent via-accent2 to-accent opacity-40 group-hover:opacity-100 transition-opacity duration-300 z-10"
+                            className="absolute top-0 left-0 w-full h-[2px] bg-[#426ED7] opacity-40 group-hover:opacity-100 transition-opacity duration-300 z-10"
                           />
 
                           {/* Topo do card: Chip refinado por camada */}
@@ -575,19 +554,19 @@ export function Services() {
                           </div>
 
                           {/* Título do Serviço */}
-                          <h4 className="relative z-10 font-display text-lg sm:text-xl font-semibold text-white mb-2 group-hover:text-accent2 transition-colors duration-200 leading-snug">
+                          <h4 className="relative z-10 font-display text-lg sm:text-xl font-semibold text-[#0F1420] mb-2 group-hover:text-[#426ED7] transition-colors duration-200 leading-snug">
                             {service.name}
                           </h4>
 
                           {/* Headline do Serviço */}
-                          <p className="relative z-10 font-body text-xs sm:text-sm text-[#CBD5E1] leading-relaxed mb-5">
+                          <p className="relative z-10 font-body text-xs sm:text-sm text-[#5B6472] leading-relaxed mb-5">
                             {service.headline}
                           </p>
 
                           {/* Bloco de Entregáveis / Módulos */}
-                          <div className="relative z-10 mt-auto pt-3.5 border-t border-[#1E293B]/90 space-y-2">
-                            <span className="font-mono text-[10px] uppercase tracking-wider text-[#94A3B8] flex items-center gap-1.5 font-semibold">
-                              <Layers className="w-3 h-3 text-accent" aria-hidden="true" />
+                          <div className="relative z-10 mt-auto pt-3.5 border-t border-[#D9D7D0] space-y-2">
+                            <span className="font-mono text-[10px] uppercase tracking-wider text-[#5B6472] flex items-center gap-1.5 font-semibold">
+                              <Layers className="w-3 h-3 text-[#426ED7]" aria-hidden="true" />
                               Entregáveis principais:
                             </span>
 
@@ -595,7 +574,7 @@ export function Services() {
                               {service.modulesList.map((item, mIdx) => (
                                 <li
                                   key={mIdx}
-                                  className="font-body text-xs text-[#F1F5F9]/85 leading-snug flex items-start gap-1.5 group-hover:text-white transition-colors"
+                                  className="font-body text-xs text-[#0F1420] leading-snug flex items-start gap-1.5 transition-colors"
                                 >
                                   <CheckCircle2
                                     className={cn(
@@ -615,13 +594,13 @@ export function Services() {
                   </div>
 
                   {/* Rodapé sutil de cada camada */}
-                  <div className="relative z-10 mt-8 pt-4 border-t border-[#1E293B]/60 flex items-center justify-between text-xs text-[#94A3B8]">
+                  <div className="relative z-10 mt-8 pt-4 border-t border-[#D9D7D0] flex items-center justify-between text-xs text-[#5B6472]">
                     <button
                       type="button"
                       onClick={() =>
                         handleNavClick(layerNum < 3 ? ((layerNum + 1) as 1 | 2 | 3) : 1)
                       }
-                      className="inline-flex items-center gap-1 font-mono text-[11px] text-accent hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1 font-mono text-[11px] text-[#426ED7] hover:text-[#0F1420] transition-colors"
                     >
                       <span>{layerNum < 3 ? 'Próxima camada' : 'Voltar ao topo'}</span>
                       <ChevronRight className="w-3.5 h-3.5" />
