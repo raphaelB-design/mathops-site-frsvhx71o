@@ -4,7 +4,6 @@ import { SlideUpMask } from '@/components/slide-up-mask'
 import { HowItWorks } from '@/components/sections/HowItWorks'
 import { Differentials } from '@/components/sections/Differentials'
 import { Helmet } from '@/components/Helmet'
-import { VideoBackdrop } from '@/components/VideoBackdrop'
 import { ControlChartLive } from '@/components/ControlChartLive'
 
 export default function Metodologia() {
@@ -19,7 +18,6 @@ export default function Metodologia() {
       </Helmet>
       {/* Methodology Page Hero */}
       <section className="relative pt-32 pb-16 px-6 md:px-12 w-full overflow-hidden bg-background">
-        <VideoBackdrop name="06-fluxos-de-luz" opacity={0.5} />
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-accent/15 blur-[120px] rounded-full z-0 pointer-events-none" />
 
         <div className="relative z-10 max-w-4xl mx-auto w-full text-center mt-12 mb-12">
@@ -73,20 +71,7 @@ export default function Metodologia() {
 
               {/* Cartão com a constelação (vídeo limitado ao cartão) */}
               <FadeIn delay={120} className="flex-1 flex">
-                <div className="relative w-full min-h-[260px] md:min-h-[320px] rounded-xl overflow-hidden border border-[#1E293B]">
-                  <VideoBackdrop
-                    name="04-constelacao-marca"
-                    opacity={0.5}
-                    objectPosition="right center"
-                  />
-                  <div
-                    className="absolute inset-0 pointer-events-none"
-                    style={{
-                      background:
-                        'radial-gradient(ellipse at center, rgba(10,15,28,0) 0%, rgba(10,15,28,0.35) 70%, rgba(10,15,28,0.7) 100%)',
-                    }}
-                  />
-                </div>
+                <div className="relative w-full min-h-[260px] md:min-h-[320px] rounded-xl overflow-hidden border border-[#1E293B]" />
               </FadeIn>
             </div>
 
