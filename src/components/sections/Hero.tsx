@@ -54,18 +54,20 @@ export function Hero() {
       {/* Main content: título/CTAs na metade esquerda; o vídeo (olho) ocupa a direita */}
       <div className="relative z-10 flex-1 flex flex-col justify-center my-8 max-w-7xl mx-auto w-full">
         <div className="flex-1 flex flex-col items-start text-left max-w-2xl lg:max-w-[44%]">
-          <h1 className="font-display font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl leading-tight tracking-tight mb-8 text-white max-w-5xl break-words">
+          <h1 className="font-editorial font-normal text-4xl sm:text-5xl md:text-6xl lg:text-[64px] xl:text-[64px] leading-tight lg:leading-[1.05] tracking-tight mb-8 text-white max-w-5xl break-words">
             <span className="inline-flex flex-wrap gap-x-3 md:gap-x-4 lg:gap-x-5 gap-y-2 md:gap-y-4 items-center">
               <span className="inline-flex flex-wrap gap-x-3 md:gap-x-4 lg:gap-x-5">
                 <SlideUpMask delay={0}>Decisões</SlideUpMask>
                 <SlideUpMask delay={50}>de</SlideUpMask>
+                <SlideUpMask delay={100}>gestão</SlideUpMask>
               </span>
-              <SlideUpMask delay={100}>gestão</SlideUpMask>
-              <SlideUpMask delay={150}>baseadas</SlideUpMask>
-              <SlideUpMask delay={200}>em</SlideUpMask>
-              <SlideUpMask delay={250}>
-                <em className="text-accent not-italic">dados.</em>
-              </SlideUpMask>
+              <span className="inline-flex flex-wrap gap-x-3 md:gap-x-4 lg:gap-x-5 lg:w-full">
+                <SlideUpMask delay={150}>baseadas</SlideUpMask>
+                <SlideUpMask delay={200}>em</SlideUpMask>
+                <SlideUpMask delay={250}>
+                  <em className="text-accent not-italic">dados.</em>
+                </SlideUpMask>
+              </span>
             </span>
           </h1>
 
@@ -95,6 +97,23 @@ export function Hero() {
                 Ver serviços
               </a>
             </div>
+            <p className="font-display text-sm text-muted-foreground mt-6 flex flex-wrap items-center gap-x-3 gap-y-2">
+              {['Enxergar', 'Modelar', 'Governar'].map((verb, idx) => (
+                <span key={verb} className="inline-flex items-center gap-3">
+                  {idx > 0 && <span aria-hidden="true" className="w-px h-3.5 bg-white/25" />}
+                  <a
+                    href="#servicos"
+                    onClick={(e) => {
+                      e.preventDefault()
+                      scrollToServices()
+                    }}
+                    className="rounded-sm hover:text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    {verb}
+                  </a>
+                </span>
+              ))}
+            </p>
           </FadeIn>
         </div>
       </div>
