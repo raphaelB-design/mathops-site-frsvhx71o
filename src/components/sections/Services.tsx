@@ -291,7 +291,7 @@ export function Services() {
           <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
             Nossas Soluções
           </span>
-          <h2 className="font-display text-4xl sm:text-5xl lg:text-[46px] font-bold text-white tracking-tight mb-5 leading-[1.15]">
+          <h2 className="font-editorial font-normal text-[32px] md:text-[48px] text-white tracking-tight mb-5 leading-[1.1]">
             Matriz de Serviços Estratégicos
           </h2>
           <p className="font-body text-base md:text-lg text-[#94A3B8] leading-relaxed">
@@ -483,7 +483,7 @@ export function Services() {
                       </div>
                     </div>
 
-                    <h3 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight mb-2">
+                    <h3 className="font-display text-2xl sm:text-3xl font-semibold text-white tracking-tight mb-2">
                       {layerGroup.meta.shortName}
                     </h3>
                     <p className="font-body text-sm sm:text-base text-[#94A3B8] max-w-2xl leading-relaxed">
@@ -575,7 +575,7 @@ export function Services() {
                           </div>
 
                           {/* Título do Serviço */}
-                          <h4 className="relative z-10 font-display text-lg sm:text-xl font-bold text-white mb-2 group-hover:text-accent2 transition-colors duration-200 leading-snug">
+                          <h4 className="relative z-10 font-display text-lg sm:text-xl font-semibold text-white mb-2 group-hover:text-accent2 transition-colors duration-200 leading-snug">
                             {service.name}
                           </h4>
 

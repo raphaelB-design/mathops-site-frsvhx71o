@@ -233,7 +233,7 @@ export function HeroExecutiveChart() {
             <span className="font-mono text-[10px] uppercase tracking-wider text-[#94A3B8] block">
               Painel Executivo C-Level
             </span>
-            <h4 className="font-display text-base font-bold text-[#F5F4F0]">
+            <h4 className="font-display text-base font-semibold text-[#F5F4F0]">
               Performance Operacional Consolidada
             </h4>
           </div>

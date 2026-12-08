@@ -26,7 +26,7 @@ export default function Metodologia() {
               O Caminho do Resultado
             </span>
           </FadeIn>
-          <h1 className="font-display font-bold text-4xl md:text-6xl leading-[0.95] tracking-tight mb-8 text-white flex flex-col items-center gap-y-2">
+          <h1 className="font-editorial font-normal text-[36px] md:text-[60px] leading-[1.1] tracking-tight mb-8 text-white flex flex-col items-center gap-y-2">
             <span className="flex flex-wrap justify-center gap-x-4">
               <SlideUpMask delay={200}>Nossa</SlideUpMask>
               <SlideUpMask delay={300}>
@@ -59,7 +59,7 @@ export default function Metodologia() {
                 <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
                   Modelagem Matemática
                 </span>
-                <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-white mb-6">
+                <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight text-white mb-6">
                   Estruturando o Caos
                 </h2>
                 <p className="font-body text-muted-foreground text-lg leading-relaxed">
@@ -81,7 +81,7 @@ export default function Metodologia() {
                 <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
                   Estatística Avançada
                 </span>
-                <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-white mb-6">
+                <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight text-white mb-6">
                   Separando o Sinal do Ruído
                 </h2>
                 <div className="flex flex-col gap-6 font-body text-muted-foreground text-lg leading-relaxed">

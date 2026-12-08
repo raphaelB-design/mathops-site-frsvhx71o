@@ -58,7 +58,7 @@ export function HowItWorks() {
             <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
               Nosso Processo
             </span>
-            <h2 className="font-display text-3xl md:text-5xl font-bold tracking-tight text-white mb-6">
+            <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight text-white mb-6">
               A Engenharia do Resultado
             </h2>
           </div>
@@ -124,7 +124,7 @@ export function HowItWorks() {
                 >
                   {step.number}
                 </div>
-                <h3 className="font-display text-xl text-white font-bold">{step.title}</h3>
+                <h3 className="font-display text-xl text-white font-semibold">{step.title}</h3>
                 <p className="font-body text-muted-foreground leading-relaxed">
                   {step.description}
                 </p>

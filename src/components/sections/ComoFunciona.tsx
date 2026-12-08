@@ -50,7 +50,7 @@ export function ComoFunciona() {
             <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
               Como Funciona
             </span>
-            <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight mb-6 text-white">
+            <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight mb-6 text-white">
               Do diagnóstico à visibilidade
             </h2>
             <p className="font-body text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
@@ -81,7 +81,9 @@ export function ComoFunciona() {
                   </span>
                 </div>
 
-                <h3 className="font-display text-2xl font-bold text-white mb-3">{step.title}</h3>
+                <h3 className="font-display text-2xl font-semibold text-white mb-3">
+                  {step.title}
+                </h3>
 
                 <p className="font-body text-sm text-muted-foreground leading-relaxed flex-1 mb-6">
                   {step.description}

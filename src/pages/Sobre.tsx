@@ -18,7 +18,7 @@ export default function Sobre() {
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden border-b border-white/10 bg-[#0A0F1C]">
         <div className="relative z-10 container px-4 md:px-6 mx-auto text-center">
           <FadeIn>
-            <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter mb-6">
+            <h1 className="font-editorial font-normal text-[36px] md:text-[60px] leading-[1.1] tracking-tighter mb-6">
               <SlideUpMask delay={100}>Sobre a MathOps</SlideUpMask>
             </h1>
             <p className="max-w-2xl mx-auto text-lg md:text-xl text-muted-foreground font-body italic">
@@ -34,7 +34,7 @@ export default function Sobre() {
           <FadeIn>
             <div className="flex flex-col items-center text-center space-y-4 mb-16">
               <SlideUpMask>
-                <h2 className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-accent">
+                <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] uppercase tracking-[0.2em] text-accent">
                   Manifesto Institucional
                 </h2>
               </SlideUpMask>
@@ -64,7 +64,7 @@ export default function Sobre() {
           <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <Card className="premium-card rounded-lg border-t-2 border-t-accent group">
               <CardHeader>
-                <CardTitle className="font-display text-2xl uppercase tracking-wider text-[#F5F4F0] group-hover:text-accent transition-colors">
+                <CardTitle className="font-display text-2xl font-semibold uppercase tracking-wider text-[#F5F4F0] group-hover:text-accent transition-colors">
                   Missão
                 </CardTitle>
               </CardHeader>
@@ -77,7 +77,7 @@ export default function Sobre() {
 
             <Card className="premium-card rounded-lg border-t-2 border-t-accent group">
               <CardHeader>
-                <CardTitle className="font-display text-2xl uppercase tracking-wider text-[#F5F4F0] group-hover:text-accent transition-colors">
+                <CardTitle className="font-display text-2xl font-semibold uppercase tracking-wider text-[#F5F4F0] group-hover:text-accent transition-colors">
                   Visão
                 </CardTitle>
               </CardHeader>
@@ -90,7 +90,7 @@ export default function Sobre() {
 
             <Card className="premium-card rounded-lg border-t-2 border-t-accent group">
               <CardHeader>
-                <CardTitle className="font-display text-2xl uppercase tracking-wider text-[#F5F4F0] group-hover:text-accent transition-colors">
+                <CardTitle className="font-display text-2xl font-semibold uppercase tracking-wider text-[#F5F4F0] group-hover:text-accent transition-colors">
                   Valores
                 </CardTitle>
               </CardHeader>

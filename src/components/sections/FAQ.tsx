@@ -62,7 +62,7 @@ export function FAQ() {
         <div className="max-w-3xl mx-auto">
           <FadeIn>
             <div className="mb-16">
-              <h2 className="font-display text-3xl md:text-5xl font-bold tracking-tight mb-6">
+              <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight mb-6">
                 Perguntas Frequentes
               </h2>{' '}
               <p className="font-body text-white/60 text-lg">

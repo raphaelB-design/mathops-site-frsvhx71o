@@ -40,7 +40,7 @@ export function Differentials() {
               <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
                 Nossos Diferenciais
               </span>
-              <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight">
+              <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight">
                 Por que a MathOps
               </h2>{' '}
             </div>
@@ -70,7 +70,7 @@ export function Differentials() {
                     strokeWidth={1.5}
                   />
                 </div>
-                <h3 className="font-display text-xl font-bold group-hover:text-accent transition-colors leading-snug text-[#F5F4F0]">
+                <h3 className="font-display text-xl font-semibold group-hover:text-accent transition-colors leading-snug text-[#F5F4F0]">
                   {diff.title}
                 </h3>
                 <p className="font-body text-[#94A3B8] leading-relaxed text-sm">{diff.desc}</p>

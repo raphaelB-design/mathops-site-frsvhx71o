@@ -17,7 +17,7 @@ export function Industries() {
               <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
                 Aplicações Setoriais
               </span>
-              <h2 className="font-display text-4xl md:text-5xl font-bold tracking-tight">
+              <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight">
                 Experiência Cross-Industry
               </h2>
             </div>
@@ -57,7 +57,7 @@ export function Industries() {
                     </div>
 
                     <div className="relative z-10 mt-auto pt-8 transition-transform duration-700 group-hover:translate-x-2">
-                      <h3 className="font-display text-2xl font-bold mb-3 text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] transition-colors">
+                      <h3 className="font-display text-2xl font-semibold mb-3 text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] transition-colors">
                         {ind.name}
                       </h3>
                     </div>

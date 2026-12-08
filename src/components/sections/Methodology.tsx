@@ -282,7 +282,7 @@ function MethodologyComponent() {
             <span className="font-mono text-xs uppercase tracking-[0.3em] text-accent font-bold mb-5 block">
               Ciclo de Execução
             </span>
-            <h2 className="font-display text-4xl md:text-6xl font-bold mb-6 tracking-tight">
+            <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight mb-6">
               Metodologia <span className="text-accent">DMAIC</span>
             </h2>
             <p className="font-body text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
@@ -388,7 +388,7 @@ function MethodologyComponent() {
                 <span className="font-mono text-sm text-accent/70 tracking-widest">
                   0{activePhase + 1}
                 </span>
-                <h3 className="font-display text-4xl md:text-6xl font-bold text-white tracking-tight">
+                <h3 className="font-display text-4xl md:text-6xl font-semibold text-white tracking-tight">
                   {phase.name}
                 </h3>
               </div>
