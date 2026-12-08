@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { Layers, Eye, Cpu, ShieldCheck, CheckCircle2, ChevronRight } from 'lucide-react'
 import { serviceLayers } from '@/config/servicesData'
 import { SectionBackdrop, SectionBackdropVariant } from '@/components/SectionBackdrop'
-import { VideoBackdrop } from '@/components/VideoBackdrop'
+
 import { useReducedMotion } from '@/hooks/use-reduced-motion'
 import { cn } from '@/lib/utils'
 
@@ -465,37 +465,6 @@ export function Services() {
                     prefersReducedMotion && '!opacity-100 !transition-none',
                   )}
                 >
-                  {/* Vídeo da camada: vídeo em movimento apenas na camada ativa (scroll storytelling);
-                      nas inativas, somente a capa estática com opacidade reduzida. */}
-                  <div
-                    aria-hidden="true"
-                    className={cn(
-                      'absolute inset-0 pointer-events-none z-0 rounded-2xl overflow-hidden transition-opacity duration-400 ease-smooth',
-                      isActive ? 'opacity-100' : 'opacity-15',
-                      prefersReducedMotion && '!opacity-60 !transition-none',
-                    )}
-                  >
-                    {layerNum === 1 ? (
-                      <VideoBackdrop
-                        name="10-varredura-operacao"
-                        opacity={0.55}
-                        videoActive={isActive || prefersReducedMotion}
-                      />
-                    ) : layerNum === 2 ? (
-                      <VideoBackdrop
-                        name="09-superficie-estatistica"
-                        opacity={0.55}
-                        videoActive={isActive || prefersReducedMotion}
-                      />
-                    ) : (
-                      <VideoBackdrop
-                        name="05-relevo-de-risco"
-                        opacity={0.55}
-                        videoActive={isActive || prefersReducedMotion}
-                      />
-                    )}
-                  </div>
-
                   {/* Header da Camada */}
                   <div className="relative z-10 mb-8 sm:mb-10">
                     <div className="flex items-center gap-3 mb-3">

@@ -10,8 +10,9 @@ const MEDIA_FILTER = 'saturate(0.55)'
 const PLAYBACK_RATE = 0.6
 // Camada azul-marinho (#0B1730) a 35% sobre o vídeo e a capa.
 const TINT_OVERLAY = 'rgba(11,23,48,0.35)'
-// Camada escura uniforme para legibilidade do texto centralizado (sem degradê lateral).
-const READABILITY_OVERLAY = 'rgba(10,15,28,0.40)'
+// Degradê radial centralizado para legibilidade do texto (mais escuro no centro, sala visível nas laterais).
+const READABILITY_OVERLAY =
+  'radial-gradient(ellipse at center, rgba(10,15,28,0.72) 0%, rgba(10,15,28,0.30) 70%)'
 
 /**
  * Fundo de vídeo da chamada final ("Comece pelo Diagnóstico Estratégico").
@@ -92,8 +93,8 @@ export function SalaExecutivaBackdrop() {
       {/* Camada azul-marinho #0B1730 a 35% */}
       <div className="absolute inset-0" style={{ backgroundColor: TINT_OVERLAY }} />
 
-      {/* Camada escura uniforme para o texto centralizado */}
-      <div className="absolute inset-0" style={{ backgroundColor: READABILITY_OVERLAY }} />
+      {/* Degradê radial para o texto centralizado */}
+      <div className="absolute inset-0" style={{ backgroundImage: READABILITY_OVERLAY }} />
     </div>
   )
 }
