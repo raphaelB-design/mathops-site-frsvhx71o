@@ -41,7 +41,7 @@ export function ValueStatement() {
                 {pills.map((pill, idx) => (
                   <div
                     key={idx}
-                    className="px-4 py-2 border border-[#D9D7D0] bg-white rounded-md font-mono text-xs uppercase tracking-wider text-[#5B6472] hover:border-[#426ED7] hover:text-[#0F1420] transition-all cursor-default"
+                    className="px-4 py-2 border border-[#D9D7D0] bg-white rounded-md font-mono text-xs uppercase tracking-wider text-[#5B6472] hover:border-[#0F1420]/50 hover:text-[#0F1420] transition-all cursor-default"
                   >
                     {pill}
                   </div>

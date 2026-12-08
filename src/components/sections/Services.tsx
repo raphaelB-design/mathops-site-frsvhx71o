@@ -29,13 +29,13 @@ const layerMetadata = [
     icon: Eye,
     colorClasses: {
       badge:
-        'border-[#D9D7D0] bg-white text-[#426ED7] group-hover:border-[#426ED7]/70 group-hover:text-[#0F1420]',
+        'border-[#D9D7D0] bg-white text-[#5B6472] group-hover:border-[#0F1420]/50 group-hover:text-[#0F1420]',
       dot: 'bg-[#426ED7]',
       legendBorder: 'border-[#D9D7D0] bg-white text-[#0F1420]',
       bullet: 'text-[#426ED7]',
       bar: 'from-[#426ED7] via-[#426ED7]/80 to-[#0F1420]',
       indicator: 'bg-[#426ED7]',
-      indicatorGlow: 'shadow-[0_0_12px_rgba(66,110,215,0.35)]',
+      indicatorGlow: '',
       textActive: 'text-[#0F1420]',
     },
   },
@@ -49,13 +49,13 @@ const layerMetadata = [
     icon: Cpu,
     colorClasses: {
       badge:
-        'border-[#D9D7D0] bg-white text-[#5B6472] group-hover:border-[#426ED7]/70 group-hover:text-[#0F1420]',
+        'border-[#D9D7D0] bg-white text-[#5B6472] group-hover:border-[#0F1420]/50 group-hover:text-[#0F1420]',
       dot: 'bg-[#5B6472]',
       legendBorder: 'border-[#D9D7D0] bg-white text-[#0F1420]',
       bullet: 'text-[#426ED7]',
       bar: 'from-[#426ED7] via-[#426ED7]/80 to-[#0F1420]',
       indicator: 'bg-[#426ED7]',
-      indicatorGlow: 'shadow-[0_0_12px_rgba(66,110,215,0.35)]',
+      indicatorGlow: '',
       textActive: 'text-[#0F1420]',
     },
   },
@@ -68,13 +68,13 @@ const layerMetadata = [
     icon: ShieldCheck,
     colorClasses: {
       badge:
-        'border-[#D9D7D0] bg-white text-[#5B6472] group-hover:border-[#426ED7]/70 group-hover:text-[#0F1420]',
+        'border-[#D9D7D0] bg-white text-[#5B6472] group-hover:border-[#0F1420]/50 group-hover:text-[#0F1420]',
       dot: 'bg-[#5B6472]',
       legendBorder: 'border-[#D9D7D0] bg-white text-[#0F1420]',
       bullet: 'text-[#426ED7]',
       bar: 'from-[#426ED7] via-[#426ED7]/80 to-[#0F1420]',
       indicator: 'bg-[#426ED7]',
-      indicatorGlow: 'shadow-[0_0_12px_rgba(66,110,215,0.35)]',
+      indicatorGlow: '',
       textActive: 'text-[#0F1420]',
     },
   },
@@ -311,7 +311,7 @@ export function Services() {
                       'inline-flex items-center gap-2 px-3 py-1.5 rounded-md border text-xs font-mono transition-all cursor-pointer',
                       layer.colorClasses.legendBorder,
                       activeLayerNumber === layer.number &&
-                        'border-[#426ED7] ring-1 ring-[#426ED7]/40',
+                        'border-[#0F1420] ring-1 ring-[#0F1420]/30',
                     )}
                   >
                     <Icon className="w-3.5 h-3.5" aria-hidden="true" />
@@ -331,11 +331,6 @@ export function Services() {
           {/* COLUNA ESQUERDA (DESKTOP STICKY top-24) */}
           <aside className="hidden lg:block lg:col-span-4 sticky top-24 z-20 self-start">
             <div className="p-6 rounded-2xl border border-[#D9D7D0] bg-white relative overflow-hidden">
-              <div
-                aria-hidden="true"
-                className="absolute -top-12 -right-12 w-32 h-32 bg-[#426ED7]/5 blur-2xl rounded-full pointer-events-none"
-              />
-
               <div className="flex items-center gap-2 mb-6">
                 <span className="font-mono text-[11px] uppercase tracking-widest text-[#5B6472] font-bold">
                   Navegação de Camadas
@@ -453,7 +448,7 @@ export function Services() {
                     // Transição de opacidade e destaque da camada
                     isActive
                       ? 'opacity-100 border-[#D9D7D0] bg-white shadow-xl'
-                      : 'lg:opacity-35 opacity-100 border-[#D9D7D0] bg-white hover:opacity-75',
+                      : 'lg:opacity-55 opacity-100 border-[#D9D7D0] bg-white hover:opacity-80',
                     // prefers-reduced-motion desliga transição e força opacidade total
                     prefersReducedMotion && '!opacity-100 !transition-none',
                   )}
@@ -463,7 +458,7 @@ export function Services() {
                     <div className="flex items-center gap-3 mb-3">
                       <span
                         className={cn(
-                          'inline-flex items-center gap-2 font-mono text-xs font-semibold px-3 py-1.5 border rounded-md uppercase tracking-wider backdrop-blur-sm',
+                          'inline-flex items-center gap-2 font-mono text-xs font-semibold px-3 py-1.5 border rounded-md uppercase tracking-wider',
                           colors.badge,
                         )}
                       >
@@ -471,7 +466,7 @@ export function Services() {
                         <span>0{layerNum}</span>
                       </span>
                       <div className="flex items-center gap-2 text-[#0F1420] font-mono text-xs font-semibold">
-                        <Icon className="w-4 h-4 text-[#426ED7]" />
+                        <Icon className="w-4 h-4 text-[#5B6472]" />
                         <span>{layerGroup.meta.title}</span>
                       </div>
                     </div>
@@ -535,14 +530,14 @@ export function Services() {
                           {/* Barra de acento sutil no topo do card */}
                           <div
                             aria-hidden="true"
-                            className="absolute top-0 left-0 w-full h-[2px] bg-[#426ED7] opacity-40 group-hover:opacity-100 transition-opacity duration-300 z-10"
+                            className="absolute top-0 left-0 w-full h-[2px] bg-[#0F1420] opacity-20 group-hover:opacity-60 transition-opacity duration-300 z-10"
                           />
 
                           {/* Topo do card: Chip refinado por camada */}
                           <div className="relative z-10 flex items-center justify-between mb-3.5">
                             <span
                               className={cn(
-                                'inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold px-2.5 py-1 border rounded-md uppercase tracking-wider backdrop-blur-sm transition-all duration-200',
+                                'inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold px-2.5 py-1 border rounded-md uppercase tracking-wider transition-all duration-200',
                                 colors.badge,
                               )}
                             >
@@ -554,7 +549,7 @@ export function Services() {
                           </div>
 
                           {/* Título do Serviço */}
-                          <h4 className="relative z-10 font-display text-lg sm:text-xl font-semibold text-[#0F1420] mb-2 group-hover:text-[#426ED7] transition-colors duration-200 leading-snug">
+                          <h4 className="relative z-10 font-display text-lg sm:text-xl font-semibold text-[#0F1420] mb-2 leading-snug">
                             {service.name}
                           </h4>
 

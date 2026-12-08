@@ -58,12 +58,12 @@ export function ComoFunciona() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
           {steps.map((step, index) => (
             <FadeIn key={step.number} delay={index * 150}>
-              <div className="flex flex-col h-full p-8 rounded-lg relative group bg-white border border-[#D9D7D0] hover:border-[#426ED7] transition-colors">
+              <div className="flex flex-col h-full p-8 rounded-lg relative group bg-white border border-[#D9D7D0] hover:border-[#0F1420]/50 transition-colors">
                 <div className="flex items-center justify-between mb-6">
-                  <span className="font-display text-5xl lg:text-6xl font-bold text-[#5B6472]/20 group-hover:text-[#426ED7]/40 transition-colors duration-500">
+                  <span className="font-display text-5xl lg:text-6xl font-bold text-[#5B6472]/25 group-hover:text-[#5B6472]/40 transition-colors duration-500">
                     {step.number}
                   </span>
-                  <span className="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 bg-white border border-[#D9D7D0] rounded-sm text-[#5B6472] group-hover:text-[#426ED7] transition-colors">
+                  <span className="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 bg-white border border-[#D9D7D0] rounded-sm text-[#5B6472] group-hover:text-[#0F1420] transition-colors">
                     {step.subtitle}
                   </span>
                 </div>
