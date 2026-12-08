@@ -4,6 +4,11 @@ import { useReducedMotion } from '@/hooks/use-reduced-motion'
 
 const VIDEO_BASE = 'https://qzdsxtqskwrslsxodexc.supabase.co/storage/v1/object/public/site-media'
 
+// Tratamento visual sóbrio aplicado à capa e ao vídeo (mesmo filtro nos dois).
+const MEDIA_FILTER = 'saturate(0.55)'
+// Velocidade de reprodução do vídeo do olho (60%).
+const PLAYBACK_RATE = 0.6
+
 type NetworkInformationLike = {
   saveData?: boolean
   effectiveType?: string

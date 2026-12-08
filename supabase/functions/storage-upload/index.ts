@@ -27,8 +27,14 @@ const SIGNATURES: DetectedType[] = [
     ext: 'webp',
     // "RIFF" nos bytes 0..3 e "WEBP" nos bytes 8..11
     matches: (b) =>
-      b[0] === 0x52 && b[1] === 0x49 && b[2] === 0x46 && b[3] === 0x46 &&
-      b[8] === 0x57 && b[9] === 0x45 && b[10] === 0x42 && b[11] === 0x50,
+      b[0] === 0x52 &&
+      b[1] === 0x49 &&
+      b[2] === 0x46 &&
+      b[3] === 0x46 &&
+      b[8] === 0x57 &&
+      b[9] === 0x45 &&
+      b[10] === 0x42 &&
+      b[11] === 0x50,
   },
   {
     mime: 'image/gif',
@@ -81,7 +87,9 @@ export default {
     const head = new Uint8Array(await file.slice(0, 12).arrayBuffer())
     const detected = detectImageType(head)
     if (!detected) {
-      return badRequest('O conteúdo do arquivo não corresponde a uma imagem JPEG, PNG, WebP ou GIF válida.')
+      return badRequest(
+        'O conteúdo do arquivo não corresponde a uma imagem JPEG, PNG, WebP ou GIF válida.',
+      )
     }
 
     const safeName = sanitizeFileName(file.name)
