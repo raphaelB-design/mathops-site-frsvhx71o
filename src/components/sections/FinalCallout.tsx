@@ -2,26 +2,20 @@ import { FadeIn } from '@/components/fade-in'
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { trackClick } from '@/services/analytics'
-import { VideoBackdrop } from '@/components/VideoBackdrop'
+import { SalaExecutivaBackdrop } from '@/components/SalaExecutivaBackdrop'
 
 export function FinalCallout() {
   return (
     <section
-      className="relative w-full py-20 md:py-28 px-6 md:px-12 bg-[#0A0F1C] text-white overflow-hidden"
+      className="relative w-full flex items-center min-h-[max(70vh,520px)] py-20 md:py-28 px-6 md:px-12 bg-[#0A0F1C] text-white overflow-hidden"
       style={{ isolation: 'isolate' }}
     >
       {/* 1.3 Brilhos radiais atmosféricos */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-accent/14 blur-[160px] rounded-full pointer-events-none" />
       <div className="absolute bottom-4 right-1/4 w-[400px] h-[300px] bg-accent2/10 blur-[140px] rounded-full pointer-events-none" />
 
-      {/* Vídeo de fundo: constelação à direita, texto à esquerda */}
-      <VideoBackdrop
-        name="04-constelacao-marca"
-        opacity={0.7}
-        objectPosition="right center"
-        overlayVariant="left"
-        overlay={false}
-      />
+      {/* Vídeo de fundo: sala executiva, com camada escura uniforme para o texto centralizado */}
+      <SalaExecutivaBackdrop />
 
       {/* Transição da faixa navy: degradê de 160px de #0A0F1C sólido para o vídeo */}
       <div
