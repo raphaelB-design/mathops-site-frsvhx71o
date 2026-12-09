@@ -34,7 +34,7 @@ export default function Sobre() {
           <FadeIn>
             <div className="flex flex-col items-center text-center space-y-4 mb-16">
               <SlideUpMask>
-                <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] uppercase tracking-[0.2em] text-accent">
+                <h2 className="font-body text-xs font-medium uppercase tracking-[0.14em] text-[#5B84E6]">
                   Manifesto Institucional
                 </h2>
               </SlideUpMask>

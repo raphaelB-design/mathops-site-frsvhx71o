@@ -311,11 +311,20 @@ export function Services() {
                       'inline-flex items-center gap-2 px-3 py-1.5 rounded-md border text-xs font-mono transition-all cursor-pointer',
                       layer.colorClasses.legendBorder,
                       activeLayerNumber === layer.number &&
-                        'border-[#0F1420] ring-1 ring-[#0F1420]/30',
+                        'border-l-[#426ED7] border-l-2 ring-1 ring-[#426ED7]/30',
                     )}
                   >
                     <Icon className="w-3.5 h-3.5" aria-hidden="true" />
-                    <span className="font-semibold text-[#0F1420]">{layer.title}</span>
+                    <span
+                      className={cn(
+                        'transition-colors',
+                        activeLayerNumber === layer.number
+                          ? 'font-bold text-[#0F1420]'
+                          : 'font-semibold text-[#0F1420]',
+                      )}
+                    >
+                      {layer.title}
+                    </span>
                   </button>
                 )
               })}
@@ -367,8 +376,8 @@ export function Services() {
                       onClick={() => handleNavClick(layer.number)}
                       className={cn(
                         'group/nav relative text-left w-full transition-all duration-400 ease-smooth flex flex-col gap-1.5 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#426ED7] rounded-lg p-2 -ml-2',
-                        isActive ? 'opacity-100' : 'opacity-40 hover:opacity-75',
-                        prefersReducedMotion && '!opacity-100 !transition-none',
+                        'opacity-100',
+                        isActive && 'rounded-r-md border-l-2 border-l-[#426ED7]',
                       )}
                     >
                       {/* Marcador no trilho */}
@@ -397,10 +406,10 @@ export function Services() {
                         />
                         <span
                           className={cn(
-                            'font-display text-base font-bold transition-colors leading-snug',
+                            'font-display text-base transition-colors leading-snug',
                             isActive
-                              ? 'text-[#0F1420]'
-                              : 'text-[#5B6472] group-hover/nav:text-[#0F1420]',
+                              ? 'font-bold text-[#0F1420]'
+                              : 'font-semibold text-[#5B6472] group-hover/nav:text-[#0F1420]',
                           )}
                         >
                           {layer.shortName}
@@ -445,12 +454,13 @@ export function Services() {
                     'relative rounded-2xl p-6 sm:p-8 lg:p-10 border transition-all duration-400 ease-smooth',
                     // Altura aproximada no desktop para scroll storytelling
                     'lg:min-h-[88vh] lg:flex lg:flex-col lg:justify-between',
-                    // Transição de opacidade e destaque da camada
-                    isActive
-                      ? 'opacity-100 border-[#D9D7D0] bg-white shadow-xl'
-                      : 'lg:opacity-55 opacity-100 border-[#D9D7D0] bg-white hover:opacity-80',
-                    // prefers-reduced-motion desliga transição e força opacidade total
-                    prefersReducedMotion && '!opacity-100 !transition-none',
+                    // Sem transparência em nenhum estado: todas as camadas em opacidade 1
+                    // (texto 100% legível sobre o fundo papel); a camada ativa se destaca
+                    // pela borda/marcador azul, não por opacidade.
+                    'opacity-100 !transition-none border-[#D9D7D0] bg-white',
+                    isActive ? 'shadow-xl' : 'hover:shadow-lg',
+                    // prefers-reduced-motion também não recebe sombra transiente
+                    prefersReducedMotion && 'hover:shadow-none',
                   )}
                 >
                   {/* Header da Camada */}
