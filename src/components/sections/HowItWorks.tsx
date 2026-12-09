@@ -51,14 +51,14 @@ export function HowItWorks() {
   }, [])
 
   return (
-    <section className="py-24 px-6 md:px-12 w-full bg-background relative overflow-hidden">
+    <section className="py-24 px-6 md:px-12 w-full bg-[#F7F6F2] relative overflow-hidden">
       <div className="max-w-4xl mx-auto w-full relative z-10">
         <FadeIn>
           <div className="mb-16">
-            <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
+            <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] font-bold mb-4 block">
               Nosso Processo
             </span>
-            <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] text-white mb-6">
+            <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] text-[#0F1420] mb-6">
               A Engenharia do Resultado
             </h2>
           </div>
@@ -82,12 +82,12 @@ export function HowItWorks() {
                 y2="0"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop offset="0%" stopColor="#3D63DD" />
-                <stop offset="100%" stopColor="#2EB8A6" />
+                <stop offset="0%" stopColor="#426ED7" />
+                <stop offset="100%" stopColor="#426ED7" />
               </linearGradient>
             </defs>
             {/* Trilho base */}
-            <line x1="0" y1="4" x2="100" y2="4" stroke="#1E293B" strokeWidth="1.5" />
+            <line x1="0" y1="4" x2="100" y2="4" stroke="#D9D7D0" strokeWidth="1.5" />
             {/* Traço que se desenha (pathLength normalizado) */}
             <line
               x1="0"
@@ -110,12 +110,11 @@ export function HowItWorks() {
 
           {steps.map((step, index) => (
             <FadeIn key={step.number} delay={index * 100}>
-              <div className="relative h-full rounded-lg border border-[#1E293B] bg-[#111827]/85 backdrop-blur-md p-6 flex flex-col gap-4">
+              <div className="relative h-full rounded-lg border border-[#D9D7D0] bg-white p-6 flex flex-col gap-4">
                 <div
                   className="font-mono text-5xl font-bold mb-2"
                   style={{
-                    color: drawn ? 'hsl(var(--accent-2))' : 'rgba(255, 255, 255, 0.1)',
-                    textShadow: drawn ? '0 0 18px hsl(var(--accent-2) / 0.35)' : 'none',
+                    color: drawn ? '#0F1420' : '#5B6472',
                     transition: prefersReducedMotion
                       ? 'none'
                       : 'color 0.5s ease, text-shadow 0.5s ease',
@@ -124,10 +123,8 @@ export function HowItWorks() {
                 >
                   {step.number}
                 </div>
-                <h3 className="font-display text-xl text-white font-semibold">{step.title}</h3>
-                <p className="font-body text-muted-foreground leading-relaxed">
-                  {step.description}
-                </p>
+                <h3 className="font-display text-xl text-[#0F1420] font-semibold">{step.title}</h3>
+                <p className="font-body text-[#5B6472] leading-relaxed">{step.description}</p>
               </div>
             </FadeIn>
           ))}

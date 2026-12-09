@@ -5,15 +5,20 @@ import { useReducedMotion } from '@/hooks/use-reduced-motion'
  * Carta de controle "viva" (versão animada do SectionBackdrop variant="control").
  * - Ao entrar na viewport: os pontos são plotados em sequência (stagger) e a linha
  *   de controle se desenha (stroke-dasharray/stroke-dashoffset + transition).
- * - Um ponto sai do limite superior (UCL), é destacado em cyan (hsl(var(--accent-2)))
+ * - Um ponto sai do limite superior (UCL), é destacado em azul (#426ED7)
  *   e depois volta ao estado normal — em loop, enquanto a seção estiver visível.
  * - prefers-reduced-motion: estado final estático (tudo plotado, ponto destacado),
  *   sem animação e sem loop.
+ * - Paleta clara: traços e textos em #0F1420 / #5B6472; o azul #426ED7 é o único destaque.
  */
 
 interface ControlChartLiveProps {
   className?: string
 }
+
+const INK = '#0F1420'
+const MUTED = '#5B6472'
+const ACCENT = '#426ED7'
 
 // Sequência de pontos (x, y) no viewBox 800x320 — o ponto de índice 12 sai pelo UCL
 const POINTS: Array<[number, number]> = [
@@ -97,33 +102,31 @@ export function ControlChartLive({ className = '' }: ControlChartLiveProps) {
       className={`absolute inset-0 pointer-events-none select-none overflow-hidden ${className}`}
     >
       <svg viewBox="0 0 800 320" className="w-full h-full" preserveAspectRatio="none">
-        {/* Linhas de limite */}
+        {/* Linhas de limite (UCL e LCL) */}
         <line
           x1="50"
           y1="70"
           x2="750"
           y2="70"
-          stroke="#EF4444"
+          stroke={MUTED}
           strokeWidth="1.5"
           strokeDasharray="6 4"
-          opacity="0.8"
         />
-        <text x="14" y="66" fill="#EF4444" fontSize="10" fontFamily="monospace">
+        <text x="14" y="66" fill={MUTED} fontSize="10" fontFamily="monospace">
           UCL (+3σ)
         </text>
 
-        {/* CL Média — Token #2EB8A6 (--accent-2) */}
+        {/* CL Média */}
         <line
           x1="50"
           y1="160"
           x2="750"
           y2="160"
-          stroke="#2EB8A6"
+          stroke={INK}
           strokeWidth="1.5"
           strokeDasharray="4 4"
-          opacity="0.9"
         />
-        <text x="14" y="156" fill="#2EB8A6" fontSize="10" fontFamily="monospace">
+        <text x="14" y="156" fill={INK} fontSize="10" fontFamily="monospace">
           CL (X̄)
         </text>
 
@@ -132,20 +135,19 @@ export function ControlChartLive({ className = '' }: ControlChartLiveProps) {
           y1="250"
           x2="750"
           y2="250"
-          stroke="#EF4444"
+          stroke={MUTED}
           strokeWidth="1.5"
           strokeDasharray="6 4"
-          opacity="0.8"
         />
-        <text x="14" y="246" fill="#EF4444" fontSize="10" fontFamily="monospace">
+        <text x="14" y="246" fill={MUTED} fontSize="10" fontFamily="monospace">
           LCL (−3σ)
         </text>
 
-        {/* Linha de controle que se desenha — Token #3D63DD (--accent) */}
+        {/* Linha de controle que se desenha */}
         <polyline
           points={POINTS.map(([x, y]) => `${x},${y}`).join(' ')}
           fill="none"
-          stroke="#3D63DD"
+          stroke={INK}
           strokeWidth="2.5"
           pathLength={1}
           strokeDasharray={prefersReducedMotion ? 'none' : '1'}
@@ -169,7 +171,7 @@ export function ControlChartLive({ className = '' }: ControlChartLiveProps) {
                   cy={cy}
                   r="12"
                   fill="none"
-                  stroke="hsl(var(--accent-2))"
+                  stroke={ACCENT}
                   strokeWidth="1.5"
                   style={{
                     opacity: outlierLit ? 0.85 : 0,
@@ -181,13 +183,13 @@ export function ControlChartLive({ className = '' }: ControlChartLiveProps) {
                   cy={cy}
                   r="6"
                   style={{
-                    fill: outlierLit ? 'hsl(var(--accent-2))' : '#3D63DD',
+                    fill: outlierLit ? ACCENT : INK,
                     opacity: pointsVisible ? 1 : 0,
                     transition: prefersReducedMotion
                       ? 'none'
                       : `fill 0.35s ease, opacity 0.3s ease ${i * POINT_STAGGER_MS}ms`,
                   }}
-                  stroke="#0A0F1C"
+                  stroke="#FFFFFF"
                   strokeWidth="1"
                 />
               </g>
@@ -199,8 +201,8 @@ export function ControlChartLive({ className = '' }: ControlChartLiveProps) {
               cx={cx}
               cy={cy}
               r="3.5"
-              fill="#3D63DD"
-              stroke="#0A0F1C"
+              fill={INK}
+              stroke="#FFFFFF"
               strokeWidth="1"
               style={{
                 opacity: pointsVisible ? 1 : 0,

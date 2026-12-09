@@ -12,7 +12,7 @@ interface Particle {
   life: number
 }
 
-const colors = ['#2d5fa8', '#f5f4f0', '#4a8de6', '#1a4a8f', '#6ba3f5', '#ffffff']
+const colors = ['#426ED7', '#2F57BF', '#0F1420', '#5B6472']
 
 export function Confetti({ active }: { active: boolean }) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
