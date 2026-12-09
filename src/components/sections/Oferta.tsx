@@ -53,27 +53,14 @@ export function Oferta() {
 
           <FadeIn delay={400}>
             <div className="p-8 border border-[#D9D7D0] bg-white flex flex-col justify-between h-full">
-              <div className="space-y-6">
-                <div>
-                  <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] block mb-2">
-                    Condição
-                  </span>
-                  <p className="font-body text-sm text-[#0F1420] leading-relaxed">
-                    Valor integralmente abatido do engajamento completo
-                  </p>
-                </div>
-
-                <div className="pt-4 border-t border-[#D9D7D0]">
-                  <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] block mb-2">
-                    Público-alvo
-                  </span>
-                  <p className="font-body text-sm text-[#0F1420] leading-relaxed">
-                    {diagnosticoEstrategico.forWhom}
-                  </p>
-                </div>
+              <div>
+                <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] block mb-2">
+                  Público-alvo
+                </span>
+                <p className="font-body text-sm text-[#0F1420] leading-relaxed">
+                  {diagnosticoEstrategico.forWhom}
+                </p>
               </div>
-
-              <div className="pt-8"></div>
             </div>
           </FadeIn>
         </div>
