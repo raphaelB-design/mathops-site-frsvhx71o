@@ -22,7 +22,7 @@ export function ValueStatement() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
           <div className="flex flex-col gap-8">
             <FadeIn>
-              <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight text-[#0F1420]">
+              <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] text-[#0F1420]">
                 Empresas não quebram por falta de esforço. Quebram por decisões que pareciam certas
                 e nunca foram testadas com dados.
               </h2>

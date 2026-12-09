@@ -18,7 +18,7 @@ export default function Sobre() {
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden border-b border-white/10 bg-[#0A0F1C]">
         <div className="relative z-10 container px-4 md:px-6 mx-auto text-center">
           <FadeIn>
-            <h1 className="font-editorial font-normal text-[36px] md:text-[60px] leading-[1.1] tracking-tighter mb-6">
+            <h1 className="font-editorial font-normal text-[32px] md:text-[52px] leading-[1.1] tracking-[-0.012em] mb-6">
               <SlideUpMask delay={100}>Sobre a MathOps</SlideUpMask>
             </h1>
             <p className="max-w-2xl mx-auto text-lg md:text-xl text-muted-foreground font-body italic">

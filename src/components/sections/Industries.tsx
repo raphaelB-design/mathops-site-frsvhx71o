@@ -17,7 +17,7 @@ export function Industries() {
               <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
                 Aplicações Setoriais
               </span>
-              <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight">
+              <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em]">
                 Experiência Cross-Industry
               </h2>
             </div>

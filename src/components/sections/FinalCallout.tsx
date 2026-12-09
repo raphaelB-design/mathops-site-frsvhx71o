@@ -28,7 +28,7 @@ export function FinalCallout() {
           <span className="inline-block px-3 py-1 bg-[#111827]/80 border border-[#1E293B] font-mono text-[10px] font-bold uppercase tracking-widest text-accent2 mb-6 rounded-sm backdrop-blur-sm">
             Próximo Passo
           </span>
-          <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight mb-4 text-[#F5F4F0]">
+          <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] mb-4 text-[#F5F4F0]">
             Comece pelo Diagnóstico Estratégico
           </h2>
           <p className="font-body text-base sm:text-lg md:text-xl text-[#94A3B8] max-w-2xl mx-auto mb-8 leading-relaxed">

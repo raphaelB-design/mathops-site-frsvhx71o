@@ -281,7 +281,7 @@ export function Services() {
           <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] font-bold mb-4 block">
             Nossas Soluções
           </span>
-          <h2 className="font-editorial font-normal text-[32px] md:text-[48px] text-[#0F1420] tracking-tight mb-5 leading-[1.1]">
+          <h2 className="font-editorial font-normal text-[28px] md:text-[40px] text-[#0F1420] tracking-[-0.012em] mb-5 leading-[1.1]">
             Matriz de Serviços Estratégicos
           </h2>
           <p className="font-body text-base md:text-lg text-[#5B6472] leading-relaxed">

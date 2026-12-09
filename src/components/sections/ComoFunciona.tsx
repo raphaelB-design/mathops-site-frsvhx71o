@@ -44,7 +44,7 @@ export function ComoFunciona() {
             <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] font-bold mb-4 block">
               Como Funciona
             </span>
-            <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight mb-6 text-[#0F1420]">
+            <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] mb-6 text-[#0F1420]">
               Do diagnóstico à visibilidade
             </h2>
             <p className="font-body text-lg text-[#5B6472] max-w-2xl mx-auto leading-relaxed">

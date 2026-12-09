@@ -29,7 +29,7 @@ export default function Diagnostico() {
               <span className="font-mono text-xs uppercase tracking-widest text-accent font-bold mb-4 block">
                 Solicitar Diagnóstico
               </span>
-              <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.1] tracking-tight mb-6 text-white">
+              <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] mb-6 text-white">
                 Vamos conversar sobre seu desafio
               </h2>
             </div>
