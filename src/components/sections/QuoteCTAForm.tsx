@@ -46,8 +46,9 @@ const schema = z.object({
 
 type FormValues = z.infer<typeof schema>
 
-const inputCls = 'bg-white/5 border-white/10 text-white h-12 text-base'
-const labelCls = 'text-xs uppercase tracking-wider text-muted-foreground font-mono'
+const inputCls =
+  'bg-white border-[#D9D7D0] text-[#0F1420] placeholder:text-[#5B6472] h-12 text-base'
+const labelCls = 'text-xs uppercase tracking-wider text-[#5B6472] font-mono'
 
 function SelectField({
   control,
@@ -75,7 +76,7 @@ function SelectField({
                 <SelectValue placeholder={placeholder} />
               </SelectTrigger>
             </FormControl>
-            <SelectContent className="bg-background border-white/10 text-white max-h-[300px]">
+            <SelectContent className="bg-white border-[#D9D7D0] text-[#0F1420] max-h-[300px]">
               {options.map((o) => (
                 <SelectItem key={o} value={o} className="text-base py-3">
                   {o}

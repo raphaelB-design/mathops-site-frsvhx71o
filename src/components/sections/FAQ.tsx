@@ -58,14 +58,14 @@ export function FAQ() {
           })}
         </script>
       </Helmet>
-      <section className="w-full py-24 md:py-32 bg-white/[0.02] border-t border-white/10 px-6 md:px-12 text-white">
+      <section className="w-full py-24 md:py-32 bg-[#F7F6F2] border-t border-[#D9D7D0] px-6 md:px-12 text-[#0F1420]">
         <div className="max-w-3xl mx-auto">
           <FadeIn>
             <div className="mb-16">
               <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] mb-6">
                 Perguntas Frequentes
               </h2>{' '}
-              <p className="font-body text-white/60 text-lg">
+              <p className="font-body text-[#5B6472] text-lg">
                 Transparência metodológica é o nosso padrão. Entenda como operamos antes de firmar
                 compromissos.
               </p>
@@ -76,12 +76,12 @@ export function FAQ() {
                 <AccordionItem
                   key={index}
                   value={`item-${index}`}
-                  className="premium-card px-6 data-[state=open]:border-accent/50 rounded-lg transition-colors overflow-hidden"
+                  className="bg-white border border-[#D9D7D0] px-6 data-[state=open]:border-[#426ED7] rounded-lg transition-colors overflow-hidden"
                 >
-                  <AccordionTrigger className="font-display text-lg text-left hover:text-accent2 py-6 text-[#F5F4F0]">
+                  <AccordionTrigger className="font-display text-lg text-left hover:text-[#426ED7] py-6 text-[#0F1420]">
                     {faq.question}
                   </AccordionTrigger>
-                  <AccordionContent className="font-body text-[#94A3B8] text-base leading-relaxed pb-6">
+                  <AccordionContent className="font-body text-[#5B6472] text-base leading-relaxed pb-6">
                     {faq.answer}
                   </AccordionContent>
                 </AccordionItem>

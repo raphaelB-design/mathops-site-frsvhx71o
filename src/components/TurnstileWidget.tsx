@@ -55,7 +55,7 @@ export function TurnstileWidget({ onVerify }: TurnstileWidgetProps) {
   }
 
   return (
-    <div className="w-full max-w-full bg-white/5 border border-white/10 rounded-lg p-3 sm:p-4 backdrop-blur-sm min-h-[97px] flex items-center justify-center sm:justify-start overflow-hidden transition-colors duration-300 hover:bg-white/10">
+    <div className="w-full max-w-full bg-white border border-[#D9D7D0] rounded-lg p-3 sm:p-4 min-h-[97px] flex items-center justify-center sm:justify-start overflow-hidden">
       <div
         ref={containerRef}
         className="flex justify-center sm:justify-start w-full max-w-full overflow-hidden"
