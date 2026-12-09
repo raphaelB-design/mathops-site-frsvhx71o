@@ -47,8 +47,11 @@ const schema = z.object({
 type FormValues = z.infer<typeof schema>
 
 const inputCls =
-  'bg-white border-[#D9D7D0] text-[#0F1420] placeholder:text-[#5B6472] h-12 text-base'
+  'bg-white border-[#D9D7D0] text-[#0F1420] placeholder:text-[#5B6472] data-[placeholder]:text-[#5B6472] h-12 text-base'
 const labelCls = 'text-xs uppercase tracking-wider text-[#5B6472] font-mono'
+const messageCls = 'text-[#B42318]'
+const submitBtnCls =
+  'w-full bg-[#426ED7] hover:bg-[#3557B4] text-white font-display font-bold text-base h-14 min-h-[44px] rounded-sm group transition-colors focus-visible:ring-2 focus-visible:ring-[#426ED7] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F7F6F2] focus-visible:outline-none disabled:opacity-60'
 
 function SelectField({
   control,
@@ -84,7 +87,7 @@ function SelectField({
               ))}
             </SelectContent>
           </Select>
-          <FormMessage />
+          <FormMessage className={messageCls} />
         </FormItem>
       )}
     />
@@ -171,7 +174,7 @@ export function QuoteCTAForm() {
                 <FormControl>
                   <Input placeholder="Seu nome" className={inputCls} {...field} />
                 </FormControl>
-                <FormMessage />
+                <FormMessage className={messageCls} />
               </FormItem>
             )}
           />
@@ -190,7 +193,7 @@ export function QuoteCTAForm() {
                     {...field}
                   />
                 </FormControl>
-                <FormMessage />
+                <FormMessage className={messageCls} />
               </FormItem>
             )}
           />
@@ -204,7 +207,7 @@ export function QuoteCTAForm() {
               <FormControl>
                 <Input placeholder="Nome da empresa" className={inputCls} {...field} />
               </FormControl>
-              <FormMessage />
+              <FormMessage className={messageCls} />
             </FormItem>
           )}
         />
@@ -233,11 +236,7 @@ export function QuoteCTAForm() {
         />
 
         {turnstileSiteKey && <TurnstileWidget key={formKey} onVerify={setTurnstileToken} />}
-        <Button
-          type="submit"
-          disabled={isSubmitting}
-          className="w-full btn-primary-gradient font-display font-bold text-base h-14 min-h-[44px] rounded-sm group"
-        >
+        <Button type="submit" disabled={isSubmitting} className={submitBtnCls}>
           {isSubmitting ? 'Enviando...' : 'Solicitar Diagnóstico Estratégico'}
           {!isSubmitting && (
             <ArrowUpRight className="w-4 h-4 ml-2 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />

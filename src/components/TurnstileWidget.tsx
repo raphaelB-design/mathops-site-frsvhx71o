@@ -19,7 +19,7 @@ export function TurnstileWidget({ onVerify }: TurnstileWidgetProps) {
       if ((window as any).turnstile && containerRef.current) {
         widgetId = (window as any).turnstile.render(containerRef.current, {
           sitekey: siteKey,
-          theme: 'dark',
+          theme: 'light',
           callback: onVerify,
           'error-callback': () => onVerify(''),
           'expired-callback': () => onVerify(''),
