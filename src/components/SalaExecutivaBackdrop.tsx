@@ -2,21 +2,20 @@ import { useEffect, useRef, useState } from 'react'
 import { useReducedMotion } from '@/hooks/use-reduced-motion'
 
 const VIDEO_BASE = 'https://qzdsxtqskwrslsxodexc.supabase.co/storage/v1/object/public/site-media'
-const NAME = '07-sala-executiva'
+const NAME = '11-sala-decisao'
 
 // Tratamento sóbrio igual ao do hero: vídeo e capa dessaturados.
 const MEDIA_FILTER = 'saturate(0.55)'
 // Velocidade de reprodução do vídeo (60%).
 const PLAYBACK_RATE = 0.6
-// Camada azul-marinho (#0B1730) a 35% sobre o vídeo e a capa.
-const TINT_OVERLAY = 'rgba(11,23,48,0.35)'
-// Degradê radial centralizado para legibilidade do texto (mais escuro no centro, sala visível nas laterais).
-const READABILITY_OVERLAY =
-  'radial-gradient(ellipse at center, rgba(10,15,28,0.72) 0%, rgba(10,15,28,0.30) 70%)'
+// Opacidade de vídeo e capa sobre o fundo #0A0F1C da seção.
+const MEDIA_OPACITY = 0.55
+// Camada escura uniforme sobre o vídeo, para legibilidade do texto.
+const DARK_OVERLAY = 'rgba(10,15,28,0.15)'
 
 /**
  * Fundo de vídeo da chamada final ("Comece pelo Diagnóstico Estratégico").
- * - Sala executiva (07-sala-executiva), em laço, sem som, 100% de opacidade, object-fit cover.
+ * - Sala de decisão (11-sala-decisao), só mp4, em laço, sem som, opacidade 0.55, object-fit cover.
  * - Capa filtrada sempre atrás do vídeo (o atributo poster não recebe filtro CSS).
  * - prefers-reduced-motion: apenas a capa, sem reprodução.
  * - O vídeo só começa a carregar quando a seção se aproxima da tela.
@@ -69,6 +68,7 @@ export function SalaExecutivaBackdrop() {
         style={{
           backgroundImage: `url(${poster})`,
           filter: MEDIA_FILTER,
+          opacity: MEDIA_OPACITY,
         }}
       />
 
@@ -76,7 +76,7 @@ export function SalaExecutivaBackdrop() {
         <video
           ref={videoRef}
           className="absolute inset-0 w-full h-full object-cover object-center"
-          style={{ filter: MEDIA_FILTER }}
+          style={{ filter: MEDIA_FILTER, opacity: MEDIA_OPACITY }}
           autoPlay
           muted
           loop
@@ -85,16 +85,12 @@ export function SalaExecutivaBackdrop() {
           onLoadedMetadata={applyPlaybackRate}
           onPlay={applyPlaybackRate}
         >
-          <source src={`${VIDEO_BASE}/videos/${NAME}.webm`} type="video/webm" />
           <source src={`${VIDEO_BASE}/videos/${NAME}.mp4`} type="video/mp4" />
         </video>
       )}
 
-      {/* Camada azul-marinho #0B1730 a 35% */}
-      <div className="absolute inset-0" style={{ backgroundColor: TINT_OVERLAY }} />
-
-      {/* Degradê radial para o texto centralizado */}
-      <div className="absolute inset-0" style={{ backgroundImage: READABILITY_OVERLAY }} />
+      {/* Camada escura uniforme para o texto centralizado */}
+      <div className="absolute inset-0" style={{ backgroundColor: DARK_OVERLAY }} />
     </div>
   )
 }
