@@ -27,7 +27,7 @@ export default {
     extend: {
       fontFamily: {
         display: ['Instrument Sans', 'Inter', 'sans-serif'],
-        editorial: ['Source Serif 4', 'Georgia', 'serif'],
+        editorial: ['"Source Serif 4"', 'Georgia', 'serif'],
         body: ['Inter', 'sans-serif'],
         sans: ['Inter', 'sans-serif'],
         mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
