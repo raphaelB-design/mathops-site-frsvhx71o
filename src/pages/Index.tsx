@@ -13,7 +13,7 @@ const ValueStatement = lazy(() =>
   import('@/components/sections/ValueStatement').then((m) => ({ default: m.ValueStatement })),
 )
 const Services = lazy(() =>
-  import('@/components/sections/Services').then((m) => ({ default: m.Services })),
+  import('@/components/sections/ServicesEditorial').then((m) => ({ default: m.ServicesEditorial })),
 )
 const ComoFunciona = lazy(() =>
   import('@/components/sections/ComoFunciona').then((m) => ({ default: m.ComoFunciona })),
