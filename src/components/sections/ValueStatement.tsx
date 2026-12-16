@@ -13,31 +13,39 @@ const pills = [
 
 export function ValueStatement() {
   return (
-    <section
-      id="about"
-      className="relative py-24 md:py-32 px-6 md:px-12 w-full bg-[#F7F6F2] border-y border-[#D9D7D0] overflow-hidden"
-    >
-      <div className="relative z-10 max-w-7xl mx-auto w-full">
-        {/* Desktop: texto à esquerda, painel executivo à direita. Celular: painel abaixo do texto */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
-          <div className="flex flex-col gap-8">
+    <section id="about" className="relative w-full overflow-hidden">
+      {/* Faixa A: manifesto em azul-marinho liso */}
+      <div className="w-full bg-[#0A0F1C]">
+        <div className="max-w-7xl mx-auto w-full px-6 md:px-12 py-16 md:py-24">
+          <div className="flex flex-col">
+            <div aria-hidden="true" className="h-[2px] w-12 bg-[#426ED7]" />
+
             <FadeIn>
-              <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] text-[#0F1420]">
+              <h2 className="mt-8 max-w-[900px] font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] text-[#FFFFFF]">
                 Empresas não quebram por falta de esforço. Quebram por decisões que pareciam certas
                 e nunca foram testadas com dados.
               </h2>
             </FadeIn>
 
             <FadeIn delay={200}>
-              <p className="font-body text-lg md:text-xl text-[#5B6472] leading-relaxed">
-                <strong className="text-[#0F1420] font-medium">MathOps Strategy</strong>&nbsp;nasce
+              <p className="mt-6 max-w-[640px] font-body text-[18px] text-[#C9CED8] leading-relaxed">
+                <strong className="text-[#FFFFFF] font-medium">MathOps Strategy</strong>&nbsp;nasce
                 do encontro entre rigor matemático e operação real. Onde antes havia opinião,
                 instalamos evidência: auditável, replicável e pronta para acompanhar o crescimento
                 da sua empresa.
               </p>
             </FadeIn>
+          </div>
+        </div>
+      </div>
+
+      {/* Faixa B: métodos e painel executivo em fundo claro */}
+      <div className="w-full bg-[#F7F6F2] border-b border-[#D9D7D0]">
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-12 py-[72px]">
+          {/* Desktop: métodos à esquerda, painel executivo à direita. Celular: painel abaixo */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
             <FadeIn delay={400}>
-              <div className="flex flex-wrap gap-3 mt-4">
+              <div className="flex flex-wrap gap-3">
                 {pills.map((pill, idx) => (
                   <div
                     key={idx}
@@ -48,11 +56,11 @@ export function ValueStatement() {
                 ))}
               </div>
             </FadeIn>
-          </div>
 
-          <FadeIn delay={300}>
-            <HeroExecutiveChart />
-          </FadeIn>
+            <FadeIn delay={300}>
+              <HeroExecutiveChart />
+            </FadeIn>
+          </div>
         </div>
       </div>
     </section>
