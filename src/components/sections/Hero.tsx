@@ -68,7 +68,7 @@ export function Hero() {
                   e.preventDefault()
                   scrollToServices()
                 }}
-                className="btn-secondary-dark inline-flex items-center justify-center gap-2 text-sm min-h-[44px] px-4 font-mono uppercase tracking-wider rounded-sm"
+                className="btn-secondary-dark inline-flex items-center justify-center gap-2 text-sm min-h-[44px] px-4 font-body uppercase tracking-wider rounded-sm"
               >
                 Ver serviços
               </a>

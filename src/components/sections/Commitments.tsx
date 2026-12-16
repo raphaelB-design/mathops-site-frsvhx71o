@@ -27,7 +27,7 @@ const commitments = [
 
 export function Commitments() {
   return (
-    <section className="w-full bg-[#FFFFFF] py-[72px] px-6 md:px-12">
+    <section className="w-full bg-[#FFFFFF] py-12 md:py-[72px] px-6 md:px-12">
       <div className="max-w-7xl mx-auto w-full">
         <p className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-10 md:mb-12">
           Compromissos
@@ -36,7 +36,7 @@ export function Commitments() {
           {commitments.map((item) => (
             <div
               key={item.num}
-              className="py-8 md:py-2 md:px-8 first:pt-8 first:md:pl-0 last:pb-8 last:md:pr-0"
+              className="max-md:py-2.5 max-md:first:pt-0 max-md:last:pb-0 md:py-2 md:px-8 md:first:pt-8 md:last:pb-8 md:first:pl-0 md:last:pr-0"
             >
               <span className="font-editorial text-[28px] leading-none text-[#426ED7] block mb-4">
                 {item.num}

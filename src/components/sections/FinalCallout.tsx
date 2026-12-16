@@ -25,7 +25,7 @@ export function FinalCallout() {
 
       <div className="max-w-5xl mx-auto w-full text-center relative z-10">
         <FadeIn>
-          <span className="inline-block px-3 py-1 bg-[#111827]/80 border border-[#1E293B] font-mono text-[10px] font-bold uppercase tracking-widest text-accent2 mb-6 rounded-sm backdrop-blur-sm">
+          <span className="inline-block px-3 py-1 bg-[#111827]/80 border border-[#1E293B] font-body text-[10px] font-bold uppercase tracking-widest text-accent2 mb-6 rounded-sm backdrop-blur-sm">
             Próximo Passo
           </span>
           <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] mb-4 text-[#F5F4F0]">
@@ -42,7 +42,7 @@ export function FinalCallout() {
             Solicitar Diagnóstico Estratégico
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
-          <div className="mt-6 font-mono text-[10px] uppercase tracking-widest text-[#94A3B8]/70">
+          <div className="mt-6 font-body text-[10px] uppercase tracking-widest text-[#94A3B8]/70">
             NDA disponível, reunião de 30 min
           </div>
         </FadeIn>

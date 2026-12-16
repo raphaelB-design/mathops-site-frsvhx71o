@@ -81,14 +81,14 @@ export function ExecutivePanelStatic() {
       {/* Cabeçalho */}
       <div className="flex items-center justify-between pb-4 border-b border-[#1E293B] mb-5 gap-4">
         <div>
-          <span className="font-mono text-[10px] uppercase tracking-wider text-[#94A3B8] block">
+          <span className="font-body text-[10px] uppercase tracking-wider text-[#94A3B8] block">
             Painel Executivo C-Level
           </span>
           <h4 className="font-display text-base font-semibold text-[#F5F4F0]">
             Performance Operacional Consolidada
           </h4>
         </div>
-        <span className="font-mono text-[9px] uppercase tracking-wider text-[#94A3B8] border border-[#1E293B] bg-[#0A0F1C]/60 rounded-sm px-2 py-1 shrink-0">
+        <span className="font-body text-[9px] uppercase tracking-wider text-[#94A3B8] border border-[#1E293B] bg-[#0A0F1C]/60 rounded-sm px-2 py-1 shrink-0">
           Dados ilustrativos
         </span>
       </div>
@@ -97,7 +97,7 @@ export function ExecutivePanelStatic() {
       <div className="grid grid-cols-3 gap-3 mb-5">
         {KPIS.map((kpi) => (
           <div key={kpi.label} className="p-3 bg-[#0A0F1C]/60 border border-[#1E293B] rounded-sm">
-            <span className="font-mono text-[10px] uppercase tracking-wider text-[#94A3B8] block">
+            <span className="font-body text-[10px] uppercase tracking-wider text-[#94A3B8] block">
               {kpi.label}
             </span>
             <span className="font-display text-2xl sm:text-3xl font-bold text-[#F5F4F0] block">
@@ -111,10 +111,12 @@ export function ExecutivePanelStatic() {
       {/* Tendência de 12 meses */}
       <div>
         <div className="flex items-center justify-between mb-2">
-          <span className="font-mono text-[10px] uppercase tracking-wider text-[#94A3B8]">
+          <span className="font-body text-[10px] uppercase tracking-wider text-[#94A3B8]">
             Evolução de Eficiência Global (12 meses)
           </span>
-          <span className="font-mono text-[10px] text-accent2 font-medium">Meta: 95%</span>
+          <span className="font-body text-[10px] text-accent2 font-medium">
+            Meta: <span className="font-mono">95%</span>
+          </span>
         </div>
 
         <div className="h-44 md:h-52 w-full relative" aria-hidden="true">
@@ -208,15 +210,15 @@ export function ExecutivePanelStatic() {
       {/* Gráficos secundários com valores fixos */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
         <div className="p-4 bg-[#0A0F1C]/60 border border-[#1E293B] rounded-sm">
-          <span className="font-mono text-[10px] uppercase tracking-wider text-[#94A3B8] block mb-3">
+          <span className="font-body text-[10px] uppercase tracking-wider text-[#94A3B8] block mb-3">
             Aderência por Área (%)
           </span>
           <div className="flex flex-col gap-3">
             {AREAS.map((item) => (
               <div key={item.label} className="flex flex-col gap-1">
-                <div className="flex items-center justify-between font-mono text-[10px] text-[#94A3B8]">
+                <div className="flex items-center justify-between font-body text-[10px] text-[#94A3B8]">
                   <span>{item.label}</span>
-                  <span className="text-[#F5F4F0]">{item.value}%</span>
+                  <span className="font-mono text-[#F5F4F0]">{item.value}%</span>
                 </div>
                 <div className="h-1.5 w-full bg-[#1E293B] rounded-full overflow-hidden">
                   <div
@@ -230,7 +232,7 @@ export function ExecutivePanelStatic() {
         </div>
 
         <div className="p-4 bg-[#0A0F1C]/60 border border-[#1E293B] rounded-sm flex flex-col">
-          <span className="font-mono text-[10px] uppercase tracking-wider text-[#94A3B8] block mb-3">
+          <span className="font-body text-[10px] uppercase tracking-wider text-[#94A3B8] block mb-3">
             Capacidade Utilizada
           </span>
           <div className="flex items-center gap-4">
@@ -253,9 +255,11 @@ export function ExecutivePanelStatic() {
                 {CAPACITY}%
               </span>
             </div>
-            <div className="flex flex-col gap-1 font-mono text-[10px] text-[#94A3B8]">
+            <div className="flex flex-col gap-1 font-body text-[10px] text-[#94A3B8]">
               <span>Utilização média da capacidade operacional</span>
-              <span className="text-accent2">Meta: {CAPACITY_TARGET}%</span>
+              <span className="text-accent2">
+                Meta: <span className="font-mono">{CAPACITY_TARGET}%</span>
+              </span>
             </div>
           </div>
         </div>

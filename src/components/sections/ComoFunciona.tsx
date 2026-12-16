@@ -50,6 +50,7 @@ export function ComoFunciona() {
         {/* Cabeçalho alinhado à esquerda, mesmo eixo de conteúdo das outras seções */}
         <FadeIn>
           <header className="mb-12 md:mb-16">
+            <div aria-hidden="true" className="h-[2px] w-12 bg-[#426ED7] mb-5" />
             <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-4 block">
               Como Funciona
             </span>

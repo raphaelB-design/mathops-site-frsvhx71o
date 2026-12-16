@@ -80,6 +80,7 @@ export function ServicesEditorial() {
       <div className="max-w-7xl mx-auto w-full">
         {/* Cabeçalho da seção */}
         <header className="mb-16 md:mb-24">
+          <div aria-hidden="true" className="h-[2px] w-12 bg-[#426ED7] mb-5" />
           <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-4 block">
             Nossas soluções
           </span>

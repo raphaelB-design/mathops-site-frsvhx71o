@@ -26,11 +26,11 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ['Instrument Sans', 'Inter', 'sans-serif'],
+        display: ['"Instrument Sans"', 'sans-serif'],
         editorial: ['"Source Serif 4"', 'Georgia', 'serif'],
-        body: ['Inter', 'sans-serif'],
-        sans: ['Inter', 'sans-serif'],
-        mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        body: ['"Instrument Sans"', 'sans-serif'],
+        sans: ['"Instrument Sans"', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       letterSpacing: {
         extreme: '0.4em',

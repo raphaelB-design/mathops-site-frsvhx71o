@@ -63,7 +63,7 @@ export function ValueStatement() {
               </ul>
             </FadeIn>
 
-            <FadeIn delay={300}>
+            <FadeIn delay={300} className="hidden md:block">
               <ExecutivePanelStatic />
             </FadeIn>
           </div>
