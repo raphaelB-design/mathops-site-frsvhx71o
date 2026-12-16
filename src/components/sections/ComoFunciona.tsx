@@ -32,57 +32,73 @@ const steps = [
   },
 ]
 
+/**
+ * Seção #como-funciona da home — versão editorial sem cartões.
+ *
+ * Três colunas separadas por fios verticais de 1px #D9D7D0 (coluna 2 em diante,
+ * apenas no desktop), abertas por um fio de 1px #0F1420. No celular, uma coluna
+ * só, com fios horizontais #D9D7D0 entre as etapas. Sem ícones, pílulas,
+ * cartões ou fonte monoespaçada.
+ */
 export function ComoFunciona() {
   return (
     <section
       id="como-funciona"
-      className="relative py-24 md:py-32 px-6 md:px-12 w-full bg-[#F7F6F2] border-t border-[#D9D7D0] overflow-hidden"
+      className="relative py-16 md:py-24 px-6 md:px-12 w-full bg-[#F7F6F2] overflow-hidden"
     >
       <div className="relative z-10 max-w-7xl mx-auto w-full">
+        {/* Cabeçalho alinhado à esquerda, mesmo eixo de conteúdo das outras seções */}
         <FadeIn>
-          <div className="mb-16 text-center">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] font-bold mb-4 block">
+          <header className="mb-12 md:mb-16">
+            <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-4 block">
               Como Funciona
             </span>
             <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] mb-6 text-[#0F1420]">
               Do diagnóstico à visibilidade
             </h2>
-            <p className="font-body text-lg text-[#5B6472] max-w-2xl mx-auto leading-relaxed">
+            <p className="font-body text-base md:text-lg text-[#5B6472] max-w-2xl leading-relaxed">
               Um caminho claro e sem ambiguidades. Cada etapa com escopo definido e resultado
               mensurável.
             </p>
-          </div>
+          </header>
         </FadeIn>
 
-        {/* 3 passos lado a lado (horizontal no desktop, vertical no celular) */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-          {steps.map((step, index) => (
-            <FadeIn key={step.number} delay={index * 150}>
-              <div className="flex flex-col h-full p-8 rounded-lg relative group bg-white border border-[#D9D7D0] hover:border-[#0F1420]/50 transition-colors">
-                <div className="flex items-center justify-between mb-6">
-                  <span className="font-display text-5xl lg:text-6xl font-bold text-[#5B6472]/25 group-hover:text-[#5B6472]/40 transition-colors duration-500">
-                    {step.number}
-                  </span>
-                  <span className="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 bg-white border border-[#D9D7D0] rounded-sm text-[#5B6472] group-hover:text-[#0F1420] transition-colors">
-                    {step.subtitle}
-                  </span>
-                </div>
+        {/* Fio escuro de abertura das três colunas (1px #0F1420) */}
+        <div aria-hidden="true" className="h-px bg-[#0F1420]" />
 
-                <h3 className="font-display text-2xl font-semibold text-[#0F1420] mb-3">
+        {/* Três colunas (uma no celular), separadas por fios de 1px #D9D7D0 */}
+        <div className="grid grid-cols-1 md:grid-cols-3 pt-8 md:pt-10">
+          {steps.map((step, index) => (
+            <FadeIn
+              key={step.number}
+              delay={index * 150}
+              className={
+                index > 0
+                  ? 'border-t border-[#D9D7D0] md:border-t-0 md:border-l md:pl-8 lg:pl-10'
+                  : undefined
+              }
+            >
+              <div className="flex flex-col h-full md:pr-8 lg:pr-10 pb-10 md:pb-2">
+                <p className="font-editorial text-[28px] leading-none text-[#426ED7] mb-3">
+                  {step.number}
+                </p>
+                <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-3 block">
+                  {step.subtitle}
+                </span>
+                <h3 className="font-body text-lg font-semibold text-[#0F1420] leading-snug mb-3">
                   {step.title}
                 </h3>
-
-                <p className="font-body text-sm text-[#5B6472] leading-relaxed flex-1 mb-6">
+                <p className="font-body text-[15px] text-[#5B6472] leading-relaxed">
                   {step.description}
                 </p>
 
                 {step.link && step.linkLabel && (
                   <Link
                     to={step.link}
-                    className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#5B6472] hover:text-[#426ED7] transition-colors group/link mt-auto pt-4 border-t border-[#D9D7D0]"
+                    className="font-body inline-flex items-center gap-2 text-sm font-semibold text-[#2F57BF] hover:text-[#426ED7] transition-colors mt-6"
                   >
                     {step.linkLabel}
-                    <ArrowRight className="w-3.5 h-3.5 text-[#426ED7] group-hover/link:translate-x-1 transition-transform" />
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </Link>
                 )}
               </div>
