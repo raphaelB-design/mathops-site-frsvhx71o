@@ -1,7 +1,7 @@
 import { FadeIn } from '@/components/fade-in'
-import { HeroExecutiveChart } from '@/components/charts/HeroExecutiveChart'
+import { ExecutivePanelStatic } from '@/components/charts/ExecutivePanelStatic'
 
-const pills = [
+const methods = [
   'DMAIC, Lean Six Sigma',
   'Dashboards Gerenciais',
   'Controle Estatístico de Processo',
@@ -39,26 +39,32 @@ export function ValueStatement() {
         </div>
       </div>
 
-      {/* Faixa B: métodos e painel executivo em fundo claro */}
+      {/* Faixa B: métodos à esquerda e painel ilustrativo à direita, em fundo claro */}
       <div className="w-full bg-[#F7F6F2] border-b border-[#D9D7D0]">
         <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-12 py-[72px]">
-          {/* Desktop: métodos à esquerda, painel executivo à direita. Celular: painel abaixo */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+          {/* Desktop: duas colunas alinhadas pelo topo. Celular: métodos em cima, painel embaixo */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">
             <FadeIn delay={400}>
-              <div className="flex flex-wrap gap-3">
-                {pills.map((pill, idx) => (
-                  <div
-                    key={idx}
-                    className="px-4 py-2 border border-[#D9D7D0] bg-white rounded-md font-mono text-xs uppercase tracking-wider text-[#5B6472] hover:border-[#0F1420]/50 hover:text-[#0F1420] transition-all cursor-default"
+              <p
+                id="about-metodos-label"
+                className="font-display text-[12px] uppercase tracking-[0.14em] text-[#5B6472]"
+              >
+                Métodos
+              </p>
+              <ul aria-labelledby="about-metodos-label" className="mt-4">
+                {methods.map((method) => (
+                  <li
+                    key={method}
+                    className="py-4 border-t border-[#D9D7D0] first:border-t-0 font-display text-[18px] font-medium text-[#0F1420]"
                   >
-                    {pill}
-                  </div>
+                    {method}
+                  </li>
                 ))}
-              </div>
+              </ul>
             </FadeIn>
 
             <FadeIn delay={300}>
-              <HeroExecutiveChart />
+              <ExecutivePanelStatic />
             </FadeIn>
           </div>
         </div>
