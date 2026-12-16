@@ -6,6 +6,9 @@ import { SeoTags } from '@/components/SeoTags'
 // São visuais (vídeos de fundo, SVGs animados), mas o conteúdo existe já no HTML
 // renderizado — nenhuma animação (DMAIC, linha, varredura de luz, contadores)
 // depende do import síncrono.
+const Commitments = lazy(() =>
+  import('@/components/sections/Commitments').then((m) => ({ default: m.Commitments })),
+)
 const ValueStatement = lazy(() =>
   import('@/components/sections/ValueStatement').then((m) => ({ default: m.ValueStatement })),
 )
@@ -29,6 +32,7 @@ export default function Index() {
       <SeoTags />
       <Hero />
       <Suspense fallback={<SectionSkeleton />}>
+        <Commitments />
         <ValueStatement />
         <Services />
         <ComoFunciona />
