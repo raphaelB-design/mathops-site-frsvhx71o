@@ -38,7 +38,7 @@ export function Commitments() {
               key={item.num}
               className="max-md:py-2.5 max-md:first:pt-0 max-md:last:pb-0 md:py-2 md:px-8 md:first:pt-8 md:last:pb-8 md:first:pl-0 md:last:pr-0"
             >
-              <span className="font-editorial text-[28px] leading-none text-[#5B84E6] block mb-4">
+              <span className="font-editorial text-[28px] md:text-[36px] leading-none text-[#5B84E6] block mb-4">
                 {item.num}
               </span>
               <h3 className="font-body font-semibold text-[18px] leading-snug text-[#FFFFFF] mb-3">

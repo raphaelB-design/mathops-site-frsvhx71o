@@ -21,7 +21,7 @@ export function ValueStatement() {
             <div aria-hidden="true" className="h-[2px] w-12 bg-[#8FA9F0]" />
 
             <FadeIn>
-              <h2 className="mt-8 max-w-[900px] font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] text-[#FFFFFF]">
+              <h2 className="mt-8 max-w-[1000px] font-editorial font-normal text-[32px] md:text-[56px] leading-[1.15] tracking-[-0.01em] text-[#FFFFFF] text-balance">
                 Empresas não quebram por falta de esforço. Quebram por decisões que pareciam certas
                 e nunca foram testadas com dados.
               </h2>

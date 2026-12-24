@@ -86,7 +86,7 @@ export function ServicesEditorial() {
           </span>
           <h2
             id="servicos-titulo"
-            className="font-editorial font-normal text-[28px] md:text-[40px] text-[#FFFFFF] tracking-[-0.012em] mb-5 leading-[1.1]"
+            className="font-editorial font-normal text-[32px] md:text-[48px] text-[#FFFFFF] tracking-[-0.01em] mb-5 leading-[1.15] text-balance"
           >
             Matriz de Serviços Estratégicos
           </h2>
@@ -113,7 +113,7 @@ export function ServicesEditorial() {
                       <p className="font-editorial text-[28px] leading-none text-[#5B84E6] mb-2">
                         {layer.numeral}
                       </p>
-                      <h3 className="font-editorial font-normal text-[28px] leading-[1.15] text-[#FFFFFF] mb-3">
+                      <h3 className="font-editorial font-normal text-[26px] md:text-[32px] leading-[1.15] text-[#FFFFFF] mb-3 text-balance">
                         {layer.shortName}
                       </h3>
                       <p className="font-body text-base text-[#A9B3C6] leading-relaxed">

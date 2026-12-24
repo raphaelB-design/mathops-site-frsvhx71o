@@ -54,7 +54,7 @@ export function ComoFunciona() {
             <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-4 block">
               Como Funciona
             </span>
-            <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] mb-6 text-[#0F1420]">
+            <h2 className="font-editorial font-normal text-[32px] md:text-[48px] leading-[1.15] tracking-[-0.01em] mb-6 text-[#0F1420] text-balance">
               Do diagnóstico à visibilidade
             </h2>
             <p className="font-body text-base md:text-lg text-[#5B6472] max-w-2xl leading-relaxed">
@@ -80,7 +80,7 @@ export function ComoFunciona() {
               }
             >
               <div className="flex flex-col h-full md:pr-8 lg:pr-10 pb-10 md:pb-2">
-                <p className="font-editorial text-[28px] leading-none text-[#2F57BF] mb-3">
+                <p className="font-editorial text-[28px] md:text-[36px] leading-none text-[#2F57BF] mb-3">
                   {step.number}
                 </p>
                 <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-3 block">
