@@ -1,5 +1,6 @@
 import { FadeIn } from '@/components/fade-in'
 import { ExecutivePanelStatic } from '@/components/charts/ExecutivePanelStatic'
+import fachadaCorporativa from '@/assets/fachada-corporativa-c67e3.webp'
 
 const methods = [
   'DMAIC, Lean Six Sigma',
@@ -14,9 +15,21 @@ const methods = [
 export function ValueStatement() {
   return (
     <section id="about" className="relative w-full overflow-hidden">
-      {/* Faixa A: manifesto em azul institucional liso */}
-      <div className="w-full bg-[#13285A]">
-        <div className="max-w-7xl mx-auto w-full px-6 md:px-12 py-16 md:py-24">
+      {/* Faixa A: manifesto em azul institucional sobre foto decorativa da fachada */}
+      <div className="relative w-full overflow-hidden bg-[#13285A]">
+        <img
+          src={fachadaCorporativa}
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full object-cover"
+          style={{ objectPosition: 'center 40%' }}
+        />
+        <div aria-hidden="true" className="absolute inset-0 md:hidden bg-[rgba(19,40,90,0.88)]" />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 hidden md:block bg-[linear-gradient(to_right,rgba(19,40,90,0.94)_45%,rgba(19,40,90,0.55)_100%)]"
+        />
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-12 py-20 md:py-32">
           <div className="flex flex-col">
             <div aria-hidden="true" className="h-[2px] w-12 bg-[#8FA9F0]" />
 
