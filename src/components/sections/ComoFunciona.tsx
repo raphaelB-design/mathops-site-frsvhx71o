@@ -33,14 +33,16 @@ const steps = [
 ]
 
 /**
- * Seção #como-funciona da home — versão editorial sem cartões.
+ * Seção #como-funciona da home — linha do tempo editorial sem cartões.
  *
- * Três colunas separadas por fios verticais de 1px #D9D7D0 (coluna 2 em diante,
- * apenas no desktop), abertas por um fio de 1px #0F1420. No celular, uma coluna
- * só, com fios horizontais #D9D7D0 entre as etapas. Sem ícones, pílulas,
- * cartões ou fonte monoespaçada.
+ * Desktop: um fio horizontal de 2px #2F57BF passa logo abaixo dos numerais e liga as
+ * três etapas; cada coluna começa com um ponto de 10px #2F57BF sobre o fio.
+ * Celular: as etapas empilhadas, com um fio vertical de 2px à esquerda e um ponto
+ * ao lado de cada numeral. Sem fios verticais entre as colunas.
  */
 export function ComoFunciona() {
+  const lastIndex = steps.length - 1
+
   return (
     <section
       id="como-funciona"
@@ -64,47 +66,68 @@ export function ComoFunciona() {
           </header>
         </FadeIn>
 
-        {/* Fio escuro de abertura das três colunas (1px #0F1420) */}
-        <div aria-hidden="true" className="h-px bg-[#0F1420]" />
+        {/* Três colunas (uma no celular) ligadas pela linha do tempo */}
+        <div className="grid grid-cols-1 md:grid-cols-3">
+          {steps.map((step, index) => {
+            const isLast = index === lastIndex
+            return (
+              <FadeIn key={step.number} delay={index * 150}>
+                <div
+                  className={
+                    'relative flex flex-col h-full pl-8 md:pl-0 md:pr-8 lg:pr-10 pb-10 md:pb-2'
+                  }
+                >
+                  {/* Celular: fio vertical de 2px à esquerda e ponto de 10px ao lado do numeral */}
+                  <span
+                    aria-hidden="true"
+                    className="md:hidden absolute left-0 top-[17px] w-[10px] h-[10px] rounded-full bg-[#2F57BF]"
+                  />
+                  {!isLast && (
+                    <span
+                      aria-hidden="true"
+                      className="md:hidden absolute left-[4px] top-[17px] bottom-0 w-[2px] bg-[#2F57BF]"
+                    />
+                  )}
 
-        {/* Três colunas (uma no celular), separadas por fios de 1px #D9D7D0 */}
-        <div className="grid grid-cols-1 md:grid-cols-3 pt-8 md:pt-10">
-          {steps.map((step, index) => (
-            <FadeIn
-              key={step.number}
-              delay={index * 150}
-              className={
-                index > 0
-                  ? 'border-t border-[#D9D7D0] md:border-t-0 md:border-l md:pl-8 lg:pl-10'
-                  : undefined
-              }
-            >
-              <div className="flex flex-col h-full md:pr-8 lg:pr-10 pb-10 md:pb-2">
-                <p className="font-editorial text-[28px] md:text-[36px] leading-none text-[#2F57BF] mb-3">
-                  {step.number}
-                </p>
-                <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-3 block">
-                  {step.subtitle}
-                </span>
-                <h3 className="font-body text-lg font-semibold text-[#0F1420] leading-snug mb-3">
-                  {step.title}
-                </h3>
-                <p className="font-body text-[15px] text-[#5B6472] leading-relaxed">
-                  {step.description}
-                </p>
+                  <p className="font-editorial font-normal text-[44px] md:text-[64px] leading-none text-[#2F57BF] mb-4 md:mb-0">
+                    {step.number}
+                  </p>
 
-                {step.link && step.linkLabel && (
-                  <Link
-                    to={step.link}
-                    className="font-body inline-flex items-center gap-2 text-sm font-semibold text-[#2F57BF] hover:text-[#426ED7] transition-colors mt-6"
+                  {/* Desktop: fio horizontal de 2px abaixo dos numerais, com ponto de 10px no início da coluna */}
+                  <div
+                    aria-hidden="true"
+                    className={
+                      'hidden md:block relative h-[10px] md:mb-6 ' +
+                      (isLast ? '' : 'md:-mr-8 lg:-mr-10')
+                    }
                   >
-                    {step.linkLabel}
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </Link>
-                )}
-              </div>
-            </FadeIn>
-          ))}
+                    <span className="absolute left-0 right-0 top-[4px] h-[2px] bg-[#2F57BF]" />
+                    <span className="absolute left-0 top-0 w-[10px] h-[10px] rounded-full bg-[#2F57BF]" />
+                  </div>
+
+                  <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-3 block">
+                    {step.subtitle}
+                  </span>
+                  <h3 className="font-body text-lg font-semibold text-[#0F1420] leading-snug mb-3">
+                    {step.title}
+                  </h3>
+                  <p className="font-body text-[15px] text-[#5B6472] leading-relaxed">
+                    {step.description}
+                  </p>
+
+                  {step.link && step.linkLabel && (
+                    <Link
+                      to={step.link}
+                      className="font-body inline-flex items-center gap-2 text-sm font-semibold text-[#2F57BF] hover:text-[#426ED7] transition-colors mt-6"
+                    >
+                      {step.linkLabel}
+                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    </Link>
+                  )}
+                </div>
+              </FadeIn>
+            )
+          })}
         </div>
       </div>
     </section>
