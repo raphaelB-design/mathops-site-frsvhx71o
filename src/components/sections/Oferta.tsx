@@ -14,9 +14,9 @@ export function Oferta() {
             <span className="font-mono text-xs uppercase tracking-widest text-[#5B6472] font-bold mb-4 block">
               Porta de Entrada
             </span>
-            <h2 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] mb-6 text-[#0F1420]">
+            <h1 className="font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] mb-6 text-[#0F1420]">
               {diagnosticoEstrategico.name}
-            </h2>
+            </h1>
             <p className="font-body text-lg md:text-xl text-[#5B6472] max-w-3xl mx-auto leading-relaxed">
               {diagnosticoEstrategico.headline}
             </p>

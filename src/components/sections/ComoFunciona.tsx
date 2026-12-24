@@ -15,9 +15,9 @@ const steps = [
   {
     number: '02',
     title: 'Implementação',
-    subtitle: 'Valor do diagnóstico abatido',
+    subtitle: 'Camada de solução',
     description:
-      'Executamos a camada de solução definida no roadmap: mapeamento de processos, painéis executivos ou modelos estatísticos. O valor do diagnóstico é abatido deste escopo.',
+      'Executamos a camada de solução definida no roadmap: mapeamento de processos, painéis executivos ou modelos estatísticos.',
     link: null as string | null,
     linkLabel: null as string | null,
   },
