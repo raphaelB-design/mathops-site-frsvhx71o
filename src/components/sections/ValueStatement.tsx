@@ -14,11 +14,11 @@ const methods = [
 export function ValueStatement() {
   return (
     <section id="about" className="relative w-full overflow-hidden">
-      {/* Faixa A: manifesto em azul-marinho liso */}
-      <div className="w-full bg-[#0A0F1C]">
+      {/* Faixa A: manifesto em azul institucional liso */}
+      <div className="w-full bg-[#13285A]">
         <div className="max-w-7xl mx-auto w-full px-6 md:px-12 py-16 md:py-24">
           <div className="flex flex-col">
-            <div aria-hidden="true" className="h-[2px] w-12 bg-[#426ED7]" />
+            <div aria-hidden="true" className="h-[2px] w-12 bg-[#8FA9F0]" />
 
             <FadeIn>
               <h2 className="mt-8 max-w-[900px] font-editorial font-normal text-[28px] md:text-[40px] leading-[1.1] tracking-[-0.012em] text-[#FFFFFF]">
@@ -28,7 +28,7 @@ export function ValueStatement() {
             </FadeIn>
 
             <FadeIn delay={200}>
-              <p className="mt-6 max-w-[640px] font-body text-[18px] text-[#C9CED8] leading-relaxed">
+              <p className="mt-6 max-w-[640px] font-body text-[18px] text-[#C9D3EA] leading-relaxed">
                 <strong className="text-[#FFFFFF] font-medium">MathOps Strategy</strong>&nbsp;nasce
                 do encontro entre rigor matemático e operação real. Onde antes havia opinião,
                 instalamos evidência: auditável, replicável e pronta para acompanhar o crescimento
@@ -40,7 +40,7 @@ export function ValueStatement() {
       </div>
 
       {/* Faixa B: métodos à esquerda e painel ilustrativo à direita, em fundo claro */}
-      <div className="w-full bg-[#F7F6F2] border-b border-[#D9D7D0]">
+      <div className="w-full bg-[#F4F2EC] border-b border-[#D9D7D0]">
         <div className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-12 py-[72px]">
           {/* Desktop: duas colunas alinhadas pelo topo. Celular: métodos em cima, painel embaixo */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">

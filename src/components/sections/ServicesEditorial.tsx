@@ -74,23 +74,23 @@ export function ServicesEditorial() {
   return (
     <section
       id="servicos"
-      className="relative py-16 md:py-24 px-6 md:px-12 w-full bg-white scroll-mt-24"
+      className="relative py-16 md:py-24 px-6 md:px-12 w-full bg-[#0A0F1C] scroll-mt-24"
       aria-labelledby="servicos-titulo"
     >
       <div className="max-w-7xl mx-auto w-full">
         {/* Cabeçalho da seção */}
         <header className="mb-16 md:mb-24">
-          <div aria-hidden="true" className="h-[2px] w-12 bg-[#426ED7] mb-5" />
-          <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-4 block">
+          <div aria-hidden="true" className="h-[2px] w-12 bg-[#5B84E6] mb-5" />
+          <span className="font-body text-xs uppercase tracking-[0.14em] text-[#8A94A8] mb-4 block">
             Nossas soluções
           </span>
           <h2
             id="servicos-titulo"
-            className="font-editorial font-normal text-[28px] md:text-[40px] text-[#0F1420] tracking-[-0.012em] mb-5 leading-[1.1]"
+            className="font-editorial font-normal text-[28px] md:text-[40px] text-[#FFFFFF] tracking-[-0.012em] mb-5 leading-[1.1]"
           >
             Matriz de Serviços Estratégicos
           </h2>
-          <p className="font-body text-base md:text-lg text-[#5B6472] leading-relaxed max-w-3xl">
+          <p className="font-body text-base md:text-lg text-[#B8C2D6] leading-relaxed max-w-3xl">
             Oito serviços em três camadas: enxergar a operação, modelar decisões e governar riscos.
           </p>
         </header>
@@ -101,8 +101,8 @@ export function ServicesEditorial() {
             const isFirstBlock = !firstServiceRendered
             return (
               <div key={layer.slug}>
-                {/* Fio de abertura do bloco da camada (1px #0F1420) */}
-                <div aria-hidden="true" className="h-px bg-[#0F1420]" />
+                {/* Fio de abertura do bloco da camada (1px rgba(255,255,255,0.35)) */}
+                <div aria-hidden="true" className="h-px bg-white/[0.35]" />
 
                 {/* 40px de respiro interno após o fio de abertura */}
                 <div className="pt-10">
@@ -110,13 +110,13 @@ export function ServicesEditorial() {
                   <div className="grid grid-cols-1 lg:grid-cols-3 lg:gap-16">
                     {/* Coluna esquerda: numeral, nome da camada e descrição */}
                     <div>
-                      <p className="font-editorial text-[28px] leading-none text-[#426ED7] mb-2">
+                      <p className="font-editorial text-[28px] leading-none text-[#5B84E6] mb-2">
                         {layer.numeral}
                       </p>
-                      <h3 className="font-editorial font-normal text-[28px] leading-[1.15] text-[#0F1420] mb-3">
+                      <h3 className="font-editorial font-normal text-[28px] leading-[1.15] text-[#FFFFFF] mb-3">
                         {layer.shortName}
                       </h3>
-                      <p className="font-body text-base text-[#5B6472] leading-relaxed">
+                      <p className="font-body text-base text-[#A9B3C6] leading-relaxed">
                         {layer.description}
                       </p>
                     </div>
@@ -140,19 +140,19 @@ export function ServicesEditorial() {
                           return (
                             <li
                               key={service.id}
-                              className="relative border-t border-b border-[#D9D7D0] -mt-px py-5 scroll-mt-28"
+                              className="relative border-t border-b border-white/[0.12] -mt-px py-5 scroll-mt-28"
                             >
                               {anchorIds.map((id) => (
                                 <span key={id} id={id} className="sr-only" aria-hidden="true" />
                               ))}
 
-                              <h4 className="font-body text-lg font-semibold text-[#0F1420] leading-snug">
+                              <h4 className="font-body text-lg font-semibold text-[#FFFFFF] leading-snug">
                                 {service.name}
                               </h4>
-                              <p className="font-body text-[15px] text-[#5B6472] leading-relaxed mt-1">
+                              <p className="font-body text-[15px] text-[#A9B3C6] leading-relaxed mt-1">
                                 {service.headline}
                               </p>
-                              <p className="font-body text-sm text-[#5B6472] leading-relaxed mt-2">
+                              <p className="font-body text-sm text-[#A9B3C6] leading-relaxed mt-2">
                                 Entregáveis: {service.modulesList.join(', ')}
                               </p>
                             </li>

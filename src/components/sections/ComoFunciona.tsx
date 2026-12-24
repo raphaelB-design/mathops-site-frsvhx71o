@@ -44,7 +44,7 @@ export function ComoFunciona() {
   return (
     <section
       id="como-funciona"
-      className="relative py-16 md:py-24 px-6 md:px-12 w-full bg-[#F7F6F2] overflow-hidden"
+      className="relative py-16 md:py-24 px-6 md:px-12 w-full bg-[#FFFFFF] overflow-hidden"
     >
       <div className="relative z-10 max-w-7xl mx-auto w-full">
         {/* Cabeçalho alinhado à esquerda, mesmo eixo de conteúdo das outras seções */}
@@ -80,7 +80,7 @@ export function ComoFunciona() {
               }
             >
               <div className="flex flex-col h-full md:pr-8 lg:pr-10 pb-10 md:pb-2">
-                <p className="font-editorial text-[28px] leading-none text-[#426ED7] mb-3">
+                <p className="font-editorial text-[28px] leading-none text-[#2F57BF] mb-3">
                   {step.number}
                 </p>
                 <span className="font-body text-xs uppercase tracking-[0.14em] text-[#5B6472] mb-3 block">
