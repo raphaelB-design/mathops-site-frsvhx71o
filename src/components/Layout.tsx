@@ -21,6 +21,7 @@ export const CRM_PORTAL_URL = 'https://portal.mathops.com.br'
 const NAV_LINKS = [
   { label: 'Início', href: '/' },
   { label: 'Serviços', href: '/#servicos' },
+  { label: 'Soluções', href: '/solucoes' },
   { label: 'Sobre', href: '/sobre' },
   { label: 'Metodologia', href: '/metodologia' },
 ]

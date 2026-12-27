@@ -52,6 +52,7 @@ const PageLoader = () => (
 )
 
 const Diagnostico = retryLazy(() => import('@/pages/Diagnostico'))
+const Solucoes = retryLazy(() => import('@/pages/Solucoes'))
 const Estatisticas = retryLazy(() => import('@/pages/Estatisticas'))
 
 function AppTracker() {
@@ -97,6 +98,7 @@ const routes = createRoutesFromElements(
         }
       />
       <Route path="/diagnostico" element={<Diagnostico />} />
+      <Route path="/solucoes" element={<Solucoes />} />
       <Route path="/sobre" element={<Sobre />} />
       <Route path="/servicos" element={<Navigate to="/#servicos" replace />} />
       <Route path="/servicos/:slug" element={<Navigate to="/#servicos" replace />} />
