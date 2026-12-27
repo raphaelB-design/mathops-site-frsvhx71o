@@ -6,6 +6,9 @@ import { SolucaoDestaqueBanner } from '@/components/solucoes/SolucaoDestaqueBann
 import { SolucaoPrateleira } from '@/components/solucoes/SolucaoPrateleira'
 import { trackClick } from '@/services/analytics'
 
+// Mesmo container e margens do cabeçalho (Layout.tsx), para alinhar o conteúdo à mesma borda.
+const CONTAINER_HEADER = 'w-full max-w-7xl mx-auto pl-2 pr-4 sm:pl-4 sm:pr-6 lg:pl-4 lg:pr-8'
+
 export default function Solucoes() {
   return (
     <div className="w-full flex flex-col min-h-dvh bg-[#0A0F1C] text-white pt-20 md:pt-24 overflow-x-hidden">
@@ -15,10 +18,14 @@ export default function Solucoes() {
           name="description"
           content="Vitrine de produtos digitais da MathOps: soluções por tema, com a Luz Aberta, plataforma de contratação e acompanhamento de energia para empresas."
         />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap"
+        />
       </Helmet>
 
-      <div className="w-full max-w-7xl mx-auto px-6 md:px-12 pt-10 pb-2">
-        <span className="block font-mono text-xs uppercase tracking-widest text-[#A9C2F5] mb-3">
+      <div className={`${CONTAINER_HEADER} pt-12 md:pt-16 pb-12 md:pb-16`}>
+        <span className="block font-mono text-xs uppercase tracking-widest text-[#A9C2F5] mb-4">
           Produtos digitais
         </span>
         <h1 className="font-editorial font-normal text-[32px] md:text-[44px] leading-[1.1] text-white">
@@ -26,9 +33,9 @@ export default function Solucoes() {
         </h1>
       </div>
 
-      <SolucaoDestaqueBanner />
+      <div className={CONTAINER_HEADER}>
+        <SolucaoDestaqueBanner />
 
-      <div className="w-full max-w-7xl mx-auto px-6 md:px-12">
         {solucoesTemas.map((tema) => (
           <SolucaoPrateleira key={tema.id} tema={tema} />
         ))}

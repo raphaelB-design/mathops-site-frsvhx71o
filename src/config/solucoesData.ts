@@ -2,7 +2,8 @@ import { WHATSAPP_URL } from '@/config/constants'
 
 // Dados da vitrine "Nossas soluções" (/solucoes).
 // Para incluir uma nova solução, adicione um item ao array `itens` do tema correspondente.
-// Um card sem `href` aparece sem botão (ex.: "Em breve").
+// Um tema com `emDesenvolvimento: true` e `itens` vazio mostra a linha "Novas soluções em desenvolvimento".
+// `identidade: 'luz-aberta'` aplica a identidade visual da Luz Aberta ao card.
 
 export const LUZ_ABERTA_URL = 'https://luzaberta.com.br'
 
@@ -14,12 +15,14 @@ export interface SolucaoCard {
   marcadores?: string[]
   href?: string
   ctaLabel?: string
+  identidade?: 'luz-aberta'
 }
 
 export interface SolucaoTema {
   id: string
   titulo: string
   itens: SolucaoCard[]
+  emDesenvolvimento?: boolean
 }
 
 export interface SolucaoDestaque {
@@ -68,39 +71,20 @@ export const solucoesTemas: SolucaoTema[] = [
         ],
         href: LUZ_ABERTA_URL,
         ctaLabel: 'Ver solução',
+        identidade: 'luz-aberta',
       },
     ],
   },
   {
     id: 'dados-e-decisao',
     titulo: 'Dados e decisão',
-    itens: [
-      {
-        id: 'dados-em-breve-1',
-        selo: 'Em breve',
-        descricao: 'Nova solução em desenvolvimento',
-      },
-      {
-        id: 'dados-em-breve-2',
-        selo: 'Em breve',
-        descricao: 'Nova solução em desenvolvimento',
-      },
-    ],
+    itens: [],
+    emDesenvolvimento: true,
   },
   {
     id: 'gestao-e-operacoes',
     titulo: 'Gestão e operações',
-    itens: [
-      {
-        id: 'gestao-em-breve-1',
-        selo: 'Em breve',
-        descricao: 'Nova solução em desenvolvimento',
-      },
-      {
-        id: 'gestao-em-breve-2',
-        selo: 'Em breve',
-        descricao: 'Nova solução em desenvolvimento',
-      },
-    ],
+    itens: [],
+    emDesenvolvimento: true,
   },
 ]
