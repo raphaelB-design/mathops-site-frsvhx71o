@@ -68,6 +68,17 @@ const layers = [
   },
 ]
 
+/**
+ * Subitem de apoio do serviço "Diagnóstico e Visibilidade Operacional"
+ * (camada 01): integração de sistemas e painéis de indicadores.
+ */
+const subitemPorServico: Record<string, { title: string; text: string }> = {
+  'diagnostico-e-visibilidade-operacional': {
+    title: 'Sua empresa já produz os dados. A gente transforma em decisão.',
+    text: 'Integramos ERP, CRM e os demais sistemas numa base única e entregamos painéis com os indicadores que sustentam cada decisão, do diagnóstico à implementação, com escopo fechado antes de começar.',
+  },
+}
+
 export function ServicesEditorial() {
   let firstServiceRendered = false
 
@@ -155,6 +166,16 @@ export function ServicesEditorial() {
                               <p className="font-body text-sm text-[#A9B3C6] leading-relaxed mt-2">
                                 Entregáveis: {service.modulesList.join(', ')}
                               </p>
+                              {subitemPorServico[service.id] && (
+                                <div className="mt-4">
+                                  <p className="font-body text-[15px] font-semibold text-[#FFFFFF] leading-snug">
+                                    {subitemPorServico[service.id].title}
+                                  </p>
+                                  <p className="font-body text-[15px] text-[#A9B3C6] leading-relaxed mt-1">
+                                    {subitemPorServico[service.id].text}
+                                  </p>
+                                </div>
+                              )}
                             </li>
                           )
                         })}
